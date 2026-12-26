@@ -1,4 +1,4 @@
-"""Figures given in the README and in docs/how-it-is-made.md, measured. Run it after pack.py.
+"""Figures given in the README, docs/how-it-is-made.md and docs/flaws.md, measured. Run it after pack.py.
 
     uv run python measure.py
 """

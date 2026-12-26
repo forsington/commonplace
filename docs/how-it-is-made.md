@@ -1,6 +1,19 @@
 # How Commonplace is made
 
-The details behind the short account in the [README](../README.md#method). The step numbers are the same. Steps 4 and 6 are told in full there.
+The details of each step follow the summary, under the same numbers. Steps 4 and 6 are told in full in the summary.
+
+## Summary
+
+1. The words come from Wiktionary. A word must occur often enough in Google Books or be known to wordfreq. Neither counts hyphenated words, so those need translations in Wiktionary. A word that the source in step 3 does not know must pass a higher bar. 18 rare words, such as psithurism and apricity, are kept by hand. The spellings of a word share one point.
+2. Wiktionary does not say which sense of a word is the usual one, so the order on the card is worked out from print and translations. 924 words were set by hand. 728 cards have a definition written or mended for this map. Those are not Wiktionary's wording.
+3. Each word gets 300 numbers for its meaning. They blend its ConceptNet Numberbatch vector with the vectors of the words in its definitions. 14,565 words are placed by definition alone.
+4. UMAP flattens that to a plane from a fixed seed.
+5. Rarity is the mean, on a logarithmic scale, of wordfreq and Google Books, 1900 to 2019.
+6. Regions are found by clustering. The AI that built this named 409 of them from their words. Nine have no clear subject and no name.
+
+Left out: phrases, inflected forms, abbreviations, misspellings, names of people, places and brands, and 5,260 words that are mainly slurs against groups of people, vulgar abuse, or about sexual violence. Plain insults such as idiot stay. So do names of peoples, languages and faiths, except a few spellings, and archaic words, with the tag shown. Plain words about sex, the body and violence are lettered only close up.
+
+Numberbatch was chosen because it covers rare words, its licence allows commercial use, and a set of probe words had sensible neighbours. No other vectors were compared.
 
 ## Step 1: the words
 
