@@ -1,0 +1,161 @@
+# Words that must be on the map, each with a pattern that its first sense must match.
+
+# Real rare words that the bar for entry must let in
+petrichor: smell|scent
+velleity: desire|will
+susurrus: whisper|rustl|murmur
+defenestrate: window
+petrichor: .
+geosmin: .
+
+# Ordinary sense first
+punk: rock music
+domination: control|power
+preventive: prevent
+playroom: children
+handmaiden: servant
+usable: capable of being used
+unerring: accurate
+fine: superior quality
+issue: question or situation
+fruit: product of fertilization
+create: into existence
+little: small
+office: work
+touch: sense|touching
+star: sky|dot
+pipe: tube
+tall: height
+bun: bread
+person: human being
+train: railway
+sufficient: enough
+ill: health
+balance: weights
+assume: true
+realize: aware
+writing: words
+words: plural of word
+internet: networks
+yes: agreement
+respectively: order
+section: part
+of: part of
+enter: into a place
+generally: rule
+God: one god
+data: facts
+basis: rests
+board: wood
+ordinary: usual
+mainly: most part
+broad: wide
+young: early part
+teacher: teaches
+month: year
+other: not the same
+to: infinitive
+onto: on top of
+black: absorbing
+prison: held
+snow: frozen
+copper: element
+nurse: medical
+egg: birds
+hydrogen: lightest
+delusion: false belief
+liberal: generous
+shin: leg
+iris: genus
+schooner: ship
+serpent: snake
+annual: year
+sleigh: vehicle
+trespass: land
+bisexual: attracted
+yeet: throw
+barcode: bars
+autistic: autism
+euthanasia: humane
+paddy: rice
+lizard: reptile
+Hun: nomadic people
+hyena: carnivores
+equipment: equipping
+enjoy: pleasure
+downtown: city
+excited: energy
+cottage: house
+upstairs: floor
+premises: land
+correspond: similar
+downstairs: floor
+diamonds: suits
+cigar: tobacco
+lipstick: lips
+mermaid: mythological
+manhole: hole
+taco: Mexican
+crevice: crack
+strapless: strap
+anteater: animals
+grandmother: .
+skinny: thin
+spinster: not married
+booby: seabird
+gay: own sex
+lesbian: attracted to other women
+queer: strange
+rape: consent
+rapist: committed rape
+incest: relatives
+molester: molest
+
+# Peoples, faiths and places, with respect
+African: Africa
+Mongolian: Mongolia
+eastern: east
+amigo: friend
+infidel: believer
+gypsy: Romani people
+hooknose: aquiline
+torta: .
+milkman: delivers milk
+Inuit: peoples of the Arctic
+Yazidi: member of
+Quechua: peoples of the Andes
+Wolof: people of Senegal
+Cree: Cree people
+Hausa: people
+Zhuang: ethnic group
+Oromo: people
+Rohingya: people
+Igbo: people
+Xhosa: people
+Shona: people
+Sotho: people
+Bambara: ethnic group
+Kongo: ethnic group
+Telugu: ethnic group
+Sindhi: person
+Inuktitut: language of the Inuit
+Acehnese: people
+Cebuano: people
+Ilocano: group
+Hindu: Hindu religion
+Shinto: religion of Japan
+Siamese: Siam
+Romani: many countries
+Pole: Poland
+Crow: Native American people
+Creek: Native American people
+Han: ethnic group of China
+Naga: peoples
+Ewe: ethnic group
+Afar: people
+Sorb: Slavic people
+Fon: people
+Shia: branch of Islam
+Jew: Judaism
+Jewish: Jews
+Islam: religion

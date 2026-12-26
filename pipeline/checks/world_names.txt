@@ -1,0 +1,495 @@
+# Names from many countries. tests/built.test.ts looks each of them up: it is told to be a name, or it opens a word that it also is.
+# One line to a name in the parts for countries and cities, several to a line in the others.
+# Countries and territories: Unicode CLDR 48, English display names. Copyright © 1991-2026 Unicode, Inc. Unicode License v3: public/licenses/Unicode-3.0.txt.
+# Cities: the hundred largest by population in GeoNames, cities15000, December 2026 (CC BY 4.0, geonames.org).
+# First names and surnames: the English Wikipedia (CC BY-SA 4.0), December 2026, from the articles List of most popular given names, List of most
+# common surnames in European countries, List of most common surnames in Asian countries, Vietnamese name, and List of common Chinese surnames.
+
+[countries]
+Ascension Island
+Andorra
+United Arab Emirates
+Afghanistan
+Antigua and Barbuda
+Anguilla
+Albania
+Armenia
+Curaçao
+Angola
+Antarctica
+Argentina
+American Samoa
+Austria
+Australia
+Aruba
+Åland Islands
+Azerbaijan
+Bosnia and Herzegovina
+Barbados
+Bangladesh
+Belgium
+Burkina Faso
+Bulgaria
+Bahrain
+Burundi
+Benin
+Saint Barthélemy
+Bermuda
+Brunei
+Bolivia
+Caribbean Netherlands
+Brazil
+Bahamas
+Bhutan
+Myanmar
+Burma
+Bouvet Island
+Botswana
+Belarus
+Belize
+Canada
+Cocos Keeling Islands
+Congo
+Central African Republic
+Switzerland
+Côte d'Ivoire
+Cook Islands
+Chile
+Cameroon
+China
+Colombia
+Clipperton Island
+Sark
+Costa Rica
+Serbia
+Cuba
+Cape Verde
+Christmas Island
+Cyprus
+Czechia
+Germany
+Diego Garcia
+Djibouti
+Denmark
+Dominica
+Dominican Republic
+Algeria
+Ceuta and Melilla
+Ecuador
+Estonia
+Egypt
+Western Sahara
+Eritrea
+Spain
+Ethiopia
+Finland
+Fiji
+Falkland Islands
+Micronesia
+Faroe Islands
+France
+Gabon
+United Kingdom
+Grenada
+Georgia
+French Guiana
+Guernsey
+Ghana
+Gibraltar
+Greenland
+Gambia
+Guinea
+Guadeloupe
+Equatorial Guinea
+Greece
+South Georgia and South Sandwich Islands
+Guatemala
+Guam
+Guinea-Bissau
+Guyana
+Hong Kong
+Heard and McDonald Islands
+Honduras
+Croatia
+Haiti
+Hungary
+Canary Islands
+Indonesia
+Ireland
+Israel
+Isle of Man
+India
+British Indian Ocean Territory
+Iraq
+Iran
+Iceland
+Italy
+Jersey
+Jamaica
+Jordan
+Japan
+Kenya
+Kyrgyzstan
+Cambodia
+Kiribati
+Comoros
+Saint Kitts and Nevis
+North Korea
+South Korea
+Kuwait
+Cayman Islands
+Kazakhstan
+Laos
+Lebanon
+Saint Lucia
+Liechtenstein
+Sri Lanka
+Liberia
+Lesotho
+Lithuania
+Luxembourg
+Latvia
+Libya
+Morocco
+Monaco
+Moldova
+Montenegro
+Saint Martin
+Madagascar
+Marshall Islands
+North Macedonia
+Mali
+Mongolia
+Macao
+Northern Mariana Islands
+Martinique
+Mauritania
+Montserrat
+Malta
+Mauritius
+Maldives
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+New Caledonia
+Niger
+Norfolk Island
+Nigeria
+Vanuatu
+Nicaragua
+Netherlands
+Norway
+Nepal
+Nauru
+Niue
+New Zealand
+Oman
+Panama
+Peru
+French Polynesia
+Papua New Guinea
+Philippines
+Pakistan
+Poland
+Saint Pierre and Miquelon
+Pitcairn Islands
+Puerto Rico
+Palestine
+Portugal
+Palau
+Paraguay
+Qatar
+Réunion
+Zimbabwe
+Romania
+Russia
+Rwanda
+Saudi Arabia
+Solomon Islands
+Seychelles
+Sudan
+Sweden
+Singapore
+Saint Helena
+Slovenia
+Svalbard and Jan Mayen
+Slovakia
+Sierra Leone
+San Marino
+Senegal
+Somalia
+Suriname
+South Sudan
+São Tomé and Príncipe
+El Salvador
+Sint Maarten
+Syria
+Eswatini
+Tristan da Cunha
+Turks and Caicos Islands
+Chad
+French Southern Territories
+Togo
+Thailand
+Tajikistan
+Tokelau
+Timor-Leste
+Turkmenistan
+Tunisia
+Tonga
+Türkiye
+Trinidad and Tobago
+Tuvalu
+Taiwan
+Tanzania
+Ukraine
+Uganda
+United States
+Uruguay
+Uzbekistan
+Vatican City
+Saint Vincent and Grenadines
+Vietnam
+Venezuela
+British Virgin Islands
+U.S. Virgin Islands
+Wallis and Futuna
+Samoa
+Kosovo
+Yemen
+Mayotte
+South Africa
+Zambia
+
+[cities]
+Shanghai
+Chongqing
+Chengdu
+Beijing
+Guangzhou
+Shenzhen
+Kinshasa
+Istanbul
+Lagos
+Ho Chi Minh City
+Tianjin
+Wuhan
+Lahore
+Xi'an
+Mumbai
+São Paulo
+Mexico City
+Hangzhou
+Karachi
+Delhi
+Moscow
+Dhaka
+Seoul
+Harbin
+Tokyo
+Dongguan
+Cairo
+Hefei
+Johannesburg
+Weifang
+Nanjing
+Shenyang
+Foshan
+London
+New York City
+Jakarta
+Bengaluru
+Jinan
+Hanoi
+Taipei
+Lima
+Bogotá
+Dalian
+Hong Kong
+Baghdad
+Wuzhong
+Qingdao
+Tehran
+Yantai
+Hyderabad
+Rio de Janeiro
+Suzhou
+Zhengzhou
+Ahmedabad
+Abidjan
+Nanning
+Kunming
+Shijiazhuang
+Changchun
+Pudong
+Sydney
+Singapore
+Melbourne
+Dar es Salaam
+Saint Petersburg
+Taiyuan
+Alexandria
+Bangkok
+Kano
+Santiago
+Cape Town
+Peshawar
+Zibo
+Jeddah
+Chennai
+Kolkata
+Xiamen
+Surat
+Yangzhou
+Huai'an
+Guiyang
+Yangon
+Bao'an
+Kabul
+Nairobi
+Wuxi
+Giza
+Lanzhou
+Bamako
+Riyadh
+Fuzhou
+Ürümqi
+New Taipei City
+Chattogram
+Addis Ababa
+Zaozhuang
+Zhongshan
+Shantou
+Los Angeles
+Faisalabad
+
+[first names, Nordic]
+Oscar Carl William Noah August Aksel Emil Oliver Alfred Theo Emma Ella Luna Alma Frida Olivia Ida Agnes Karla Nora Nóa Brandur Matteo Eiri Baldur NA Hanna Ann
+Bára Eino Leo Elias Väinö Onni Alvar Oiva Aatos Linnea Aino Viola Aava Lilja Sofia Aada Eevi Isla Jökull Óliver Matthías Birnir Alexander Aron Styrmir Birkir
+Viktor Matthildur Izak Liam Johannes Jakob Olav Sofie Ellinor Astrid Selma Hugo Nils Otto Vera Alice Elsa Freja Alba Inuk Malik Minik Inunnguag Norsaq Aputsiaq
+Ivik Miki Maligiaq Inutsiaq Ivaana Nivi Uiloq Niviaq Isabella Ivalu Malu Paninnguaq Aviana Paneeraq
+
+[first names, German]
+Mohammed Liam Henry Matteo Noah Emil Theo Elias Finn Oskar Leo Luca Paul Leon Felix Hannah Emma Mia Emilia Mathilda Lia Charlotte Clara Mila Emily Sophia Lina
+Ella Jakob Maximilian David Jonas Marie Anna Lena Valentina Lea Laura Gabriel Louis Elio Leano Sofia Elena Olivia Nora
+
+[first names, Spanish]
+Hugo Mateo Martín Leo Lucas Manuel Pablo Alejandro Enzo Daniel Oihan Julen Aimar Markel Ibai Jon Luka Luken Izei Jan Biel Pol Nil Martí Marc Àlex Liam Lucía
+Sofía Martina María Julia Valeria Olivia Emma Paula Vega Malen Laia Ane Nora June Alaia Maddi Nahia Júlia Mia Ona Gala Aina Santiago Maximiliano Oliver Diego
+Leonardo Iker Sebastián Juan Mía Emilia Valentina Camila Alexa Isabella Victoria Renata Felipe Bautista Benjamín Bruno Joaquín Noah Benicio Valentino Gael
+Valentín Lorenzo Facundo Thiago Gaspar NA Julieta Aurora Isidora Trinidad Amanda Vicente Antonella Eithan Gabriel Adriel Aitana Alessia Zoe Almudena Bianca
+Samuel Julián Emiliano Nicolás Luciana Sara Zoé José Jorge Ernesto Roberto Eduardo Raúl Yanet Mercedes Caridad Tania Elizabeth Ana Odalys Yadira
+
+[first names, Vietnamese]
+Tuân Hùng Nam Huy Long Hai Hieu Son Hoang Duy Anh Linh Hà Trang Phương Thảo Ngọc Thùy Hoa Nguyên
+
+[first names, Chinese]
+Yìchén Yǔxuān Hàoyǔ Yǔchén Zǐmò Yǔháng Hàorán Zǐháo Yī Zǐ Yǔ Xīn Kě Mèng Chia-hao Chih-ming Chun-chieh Chien-hung Chun-hung Chih-hao Chih-wei Wen-Hsiung
+Chin-lung Chih-chiang Shu-fen Shu-hui Mei-ling Mei-hui Li-hua Shu-chuan Shu-chen Shu-hua
+
+[first names, Indian]
+Shivansh Dhruv Kabir Vedant Kiaan Aarav Arjun Viraj Krishna Avyan Ram Mohammed Santosh Sanjay Sunil Rajesh Ramesh Ashok Manoj Anil Aditi Inaya Aarya Kiara
+Aadhya Vamika Pari Jiya Mehar Amayra Sunita Anita Gita Rekha Shanti Usha Asha Mina Laxmi Sita
+
+[first names, Arabic]
+Mohamed Abdullah Ahmed Ali Yousouf Omar Adam Abd Khaled Fahd Maryam Fatima Lyn Hur Lian Maria Malak Nur Mila Farah Youssef Mahmoud Mustafa Yassin Taha Hamza
+Bilal Peter Pierre George John Mina Beshoi Kirollos Mark Fadi Habib Shaimaa Fatma Maha Farida Aya Shahd Ashraqat Sahar Fatin Dalal Mary Marina Irene Habiba Hana
+Marwa Nada Salma Abdelkader Mohammed Rachid Said Ibrahim Djamel Imene Sara Yasmine Lyna Amina Meriem Karima Melissa Lydia Amir Naïm Ayoub Younès Wassim Amine
+Inès Noûr Assia Aïcha Nora Amira Haroun Yahya Zakaria Yaakoub Yassine Sajed Mariem Rayhane Lina Mayar Essil Beya Soujoud Jouri Eline Abdallah Tareq Hassan Rania
+Sarah Reem Hoda Mona Eisha Nesreen Muhammed Hussein Hydar Hasan Kathem Ammar Muhamad Ahmad Yusuf Umar Shaham Sanad Karam Hashim Misk Wateen Massa Zayna Mariam
+Mira Leen Aylin Elie Mohammad Charbel Christian Joe Marie Jessica Zeinab Maya Layla Christina Amal Abdulrahman Turki Bandar NA Latifa Hessa Maysoun Nouf Noor
+Reema Alanoud Abdul Osama Nabeel Muhammad Hani Hisham Saeed Eman Huda Hanan Zahra Nadia Alaa Fahad Yousef Abdulaziz Faisal Bader Hussa Sherifa Aisha Lulwa
+Shaikha
+
+[first names, other countries]
+Antonio Isabel Esperanza Milagrosa Solomon Abdela Mehamed Kemal Ebrahim Michael Daba Fanta Sima Aman Araya Berta Rahel Nida Jean James Emmanuel Joseph Moses
+Prince Junior Abraham Esther Hawa Annie Martha Mamie Oretha Rebecca Patience Mamadou Moussa Mahamadou Adama Bakary Abdoulaye Modibo Oumar Sekou Souleymane
+Fatoumata Aminata Awa Oumou Djeneba Bintou Kadiatou Musa Abubakar Sani Sunday Usman Blessing Grace Zainab Joy Ibrahima Cheikh Amadou Ousmane Modou Abdou Aliou
+Fatou Ndeye Khady Aïssatou Coumba Mariama Amy Abu Francis Amara Josephine Christiana Abdi Mahamed Maryan Halima Sahra Khadija Lethabo Lubanzi Nkazimulo Nkanyezi
+Langelihle Lesedi Lethokuhle Siphosethu Onalerona Zanokuhle Melokuhle Lisakhanya Onthatile Omphile Olwemihla Okot Fahim Jamal Abdo Samir Mohamad Suleyman Asim
+Yasmin Samira Iman Ameera Ahou Akissi Amoin Affoue Lou Adjoua Amenan Brou Aninha Domingas Edna Glória Felismina Joaquina Mariana Zulmira Vitória Aissatou
+Mariame Hadja Agustín Caleb Dylan Danae Alexia Alicia Ariana Ravi Miguel Heitor Artur Théo Bernardo Davi João Antônio Francisco Carlos Paulo Pedro Luiz Marcos
+Helena Maitê Cecília Isis Heloísa Francisca Antônia Adriana Juliana Marcia Fernanda Patrícia Aline Theodore Jack Benjamin Thomas Léo Arthur Édouard Amelia Chloe
+Lily Florence Juliette Beatrice Charlie Romy Jayden Dariel Abigail Elianny Ashley Ider Aarón Carlo Ángel Arleth Fiorella Julimar Luis Matías Ethan Marian
+Alejandra Meredith Baptiste Jacques Rose Stephanie Nadège Natacha Fabienne Nathalie Roseline Jacqueline Marjorie Isaac Aylam Adrian Cristhian Dara Kassandra
+Ámbar Ariadna Cristel Aiden Malachi Nathaniel Joshua Josiah Zahir Nathan Arianna Gianna Kyra Azora Azariah Aria Azaria Adrián Andrew Eddy Salatiel Anieli Maddie
+Abril Ailany Alessandra Barbara Aminadab Aibar Eider Endrick Enoc Ian Jatniel Cailín Elianys Ivanna Miranda Rafael Dante Luana Danna Allison Milagros Maia Elian
+Eliam Catalina Milena Ainara Elijah Robert Richard Charles Evelyn Eliana Patricia Linda Jennifer Susan Margaret Dorothy Luciano Mathias Marcelo Abby Salomé
+Delfina Cataleya Alysha Isabelle Emely Davit Narek Hayk Mik Mont Areg Tigran Armen Karen Samvel Gevorg Ashot Arman Hovhannes Gagik Nare Luse Arp Angelina Yeva
+Mane Emili Anahit Gayane Karine Hasmik Lusine Susanna Armine Narine Lilit Uğur Raul Huseyn Yusif Miran Aykhan Tunar Murad Elchin Vugar Anar Elnur Elshan Rashad
+Ilgar Vusal Melisa Nilay Ayla İnci Alisa Sevinj Gunel Leyla Aygun Gunay Sevda Vusala Konul Aysel Tarana Arif Farhan Sami Asif Ayaan Zidan Rahim Salman Imran
+Syed Kazi Sheikh Ayesha Taslima Sumaiya Saia Faria Jannat Musrat Rafia Sharmin Jannatul Fatema Sadia Asma Nasrin Farjana Nima Som Lal Hari Prem Kamal Kumar Raj
+Mangal Chandra Man Kinga Indra Santa Devi Tara Amber Haji Yong Nurul Lau Lee Nor Ling Ting Hong Chan Han Sam Khan Heng Ron Ryan Dani Da Di Song Kim Yan Ni Li
+Sina Sophie Nan Thea Chang Sutrisno Slamet Mulyadi Herman Supardi Ismail Suprianto Suparman Junaidi Wahyudi Kenzie Nurhayati Sulastri Sumiati Sri Sumarni
+Sunarti Siti Aminah Ernawati Kartini Allea Alifazea Adiva Aleeya Khalisa Arumi Fatimah Inara Maisya Amir-Ali Amir-Hossein Hossein AbulFazl Amir-Abbas Samyar
+Mohammad-Taha Mahdi Reza Mohammad-Reza Abbas Ali-Reza Fatemeh Helma Yasna Ava Mersana Nazanin-Zahra Baran Fatemeh-Zahra Ma Sakineh Roghayyeh Khadije Somayyeh
+Yosef Ariel Lavi Eitan Raphael Uri Elia Yehuda Ari Yusef Omer Jude Niel Taim Avigail Libi Tamar Yael Ayala Noa Adel Edel Shams Malek Jori Marya Lin Sama Celine
+Leah Ayalah Lur Ao Minato Haruto Asahi Ren Yuito Nagi Haru Sora Ritsu Iori Rui Saku Hinata Ran Sui Himari Rin Mei Hina Aoi Kotoha Tsumugi Yuzuki Mio Mashiro
+Koharu Iroha Uta Mukhammed Aysultan Alikhan Mukhammad Alidar Alan Khamza Medina Asylym Aysha Tomiris Ayim Rayana Mariyam Alinur Nurislam Emir Saliha Fátima
+Aliya Safiya Aruuzat Hadicha Aruuke Amar Wan Harraz Izz Aariz Aisyah Dhia Naura Ayra Puteri Tenun Khangai Anand Erhes Tushig Amin-Erdene Michele Sondor
+Egshiglen Anhilen Sun Raza Pan Zan Lamin Roi Mao Ba Min Yu Lei Ye Yin Wei Yi Krishan Dhan Kamala Hussain Zahid Shahid Saqib Nomaan Fozia Bismah Sobia Farrah
+Farzana Sakeena Jacob Ezekiel Matthew Althea Angel Zoey Princess Samantha Yi-joon Ha-joon Do-yoon Eun-woo Seo-jun Si-woo Ji-ho Seon-woo Do-yeon Yoo-joon Seoh-ah
+Yi-seo Ah-yoon Ji-ah Ha-yoon Seo-yoon Ji-yoo Shi-ah Ji-an Ah-rin Roshan Dinesh Saman Pradeep Mahesh Fernando Aruna Asela Nayana Priyanka Anjana Nirmala Abdullo
+Abubakr Sumayah Asiya Oisha Googoosh Anohito Indira Somchai Prasoet Sombun Somsak Narong Prasit Somphon Sombat Udom Wichian Somchit Nittaya Prani Kanchana
+Sukanya Wilai Watsana Rattana Wanphen Alparslan Göktuğ Metehan Kerem Ömer Atlas Aras Mehmet Ahmet Hüseyin İsmail Osman Alya Defne Gökçe Zeynep Asel Umay Asya
+Elisa Duru Ayşe Emine Hatice Elif Meryem Şerife Zehra Sultan Abdulla Muhammadali Mustafo Abdulloh Muhammadyusuf Muhammadamin Nurmuhammad Muhammadjon Imronbek
+Muhammadziyo Soliha Yasmina Muslima Imona Shukrona Sumayya Ifora Sa Mudina Noel Joel Roan Alteo Roel Dion Ajla Amelja Leandra Ambra Klea Amaris Reina Jordi
+Michail Macviej Raman Aliaksandr Safija Vasilisa Kseniya Jules Victor Louise Eva Davud Isa Adi Feđa Mak Rejan Vasilije Lazar Stefan Uroš Jovan Dušan Aleksa
+Pavle Matej Ema Sofija Una Milica Marija Irina Dunja Teodora Nađa Aleksandar Georgi Kaloyan Martin Teodor Nikola Dimitar Boris Samuil Raya Nikol Daria Gabriela
+Alexandra Mihaela Jakov Toma Petar Niko Ivan Roko Rita Nika Lucija Marta Dora Lara Andreas Georgios Konstantinos Christos Nikolaos Michalis Panagiotis Ioannis
+Marios Dimitrios Eleni Androula Panagiota Katerina Ioanna Kyriaki Jakub Matyáš Matěj Vojtěch Dominik Viktorie Eliška Natálie Amálie Julie Rozálie Freddie Poppy
+Freya Ivy Elsie Robin Sebastian Miron Rasmus Lenna Raphaël Léon Iris Adèle Gabrielle Maël Jade Ambre Giorgi Aleksandre Demetre Noe Dachi Ioane Vache Nitsa Elene
+Mariami Taia Lile Nia Nene Giorgos Dimitris Alexandros Vasilis Angelos Aikaterini Anastasia Vasiliki Konstantina Dimitra Harry Lilly Bonnie Olivér Levente Máté
+Marcell Bence Milán Zalán Dániel Léna Olívia Boglárka Lili Kamilla Rían Oisín Fionn Tadhg Cillian Éabha Fiadh Sadie Croía Éala Teddy Edoardo Tommaso Francesco
+Alessandro Mattia Gabriele Riccardo Andrea Ginevra Vittoria Giulia Ludovica Matilde Alfie Archie Phoebe Olivers Teodors Emīls Kārlis Gustavs Roberts Jēkabs
+Lūkass Marks Tomass Emīlija Amēlija Melānija Estere Alise Mattheo Alina Markas Benas Adomas Matas Nojus Leonas Lukas Ąžuolas Dominykas Amelija Adelė Luknė Liepa
+Emilija Olivija Mateja Gabija Izabelė Zoran Goran Dragan Dejan Igor Ilija Damjan Marko Mihail Biljana Vesna Snezana Violeta Aleksandra Suzana Ivana Jana Dua
+Jovana Bisera Nina Matei Damir Alexandru Maxim Bogdan Damian Miloš Milan Vuk Andrej Jelena Dragana Anđela Maša Ksenija Bogdana Sem Mees Levi Yara Milou Oisin
+Aoife Meabh Nikodem Antoni Aleksander Franciszek Ignacy Stanisław Mikołaj Zofia Maja Zuzanna Oliwia Pola Alicja Tomás Duarte Afonso Lourenço Leonor Benedita
+Carolina Camilla Andrei Ştefan Ioan Ionut Nicolas Ioana Stefania Andreea Antonia Mikhail Aleksandr Lev Artem Matvey Sergei Dmitry Alexey Evgeny Artyom Sofiya
+Mariya Viktoriya Varvara Polina Yelena Olga Natalia Yekaterina Tatiana Yulia Rory Finlay Harris Millie Rosie Vukan Mirjana Ljiljana Snežana Gordana Petra Michal
+Tomáš Filip Tobias Šimon Matias Viktória Sára Natália Diana Nik Lovro Tim Lan Zala Julija Ela Ajda Vita Oleksandr Tymofiy Matviy Maksym Bohdan Danylo Dmytro
+Sofiia Solomiya Anastasiya Zlata Emiliya Kateryna Osian Lottie Harper Hudson Hazel Matilda Domingos Mario Joana Filomena Sandra Manea Hia Kahanui Kai Luke Asher
+Kaia Kayden Ariki Wiremu Koa Mikaere Rangi Nikau Rawiri Kiwa Kahurangi Manaaki Lucy Aroha Moana Anahera Atarangi Manaia Rangimarie Marama Tui Tiare Hinano Poema
+Maeva Vaea Titaua Moea Moeata Tarita
+
+[surnames, Nordic]
+Andersson Johansson Karlsson Nilsson Eriksson Larsson Olsson Persson Svensson Gustafsson Pettersson Jonsson Jansson Hansson Bengtsson Jönsson Lindberg
+Jakobsson Magnusson Olofsson Blind Nutti Labba Hansen Johansen Olsen Larsen Andersen Pedersen Nilsen Kristiansen Jensen Karlsen Johnsen Pettersen Eriksen Berg
+Haugen Hagen Johannessen Andreassen Jacobsen Dahl Jørgensen Halvorsen Henriksen Lund Nineteen Nielsen Christensen Sørensen Rasmussen Petersen Madsen Kristensen
+Thomsen Christiansen Poulsen Møller Mortensen Korhonen Virtanen Mäkinen Nieminen Mäkelä Hämäläinen Laine Heikkinen Koskinen Järvinen Lehtonen Lehtinen Saarinen
+Salminen Heinonen Niemi Heikkilä Kinnunen Salonen Turunen Salo Laitinen Tuominen Rantanen Karjalainen Jokinen Mattila Savolainen Lahtinen Ahonen Blöndal
+Thorarensen Möller Waage Bergmann Briem Thorlacius Hjaltalín Scheving Kvaran Fjeldsted Norðdahl Berndsen
+
+[surnames, German]
+Müller Schmidt Schneider Fischer Meyer Weber Wagner Schulz Becker Hoffmann Gruber Huber Bauer Pichler Steiner Moser Mayer Hofer Leitner Berger Fuchs Eder Schmid
+Winkler Schwarz Maier Reiter Mayr Wimmer Egger Brunner Lang Baumgartner Auer Binder Lechner Wolf Wallner Aigner Ebner Koller Lehner Haas Schuster Heilig
+
+[surnames, Spanish]
+García Fernández González Rodríguez López Martínez Sánchez Pérez Martín Gómez Ruiz Hernández Jiménez Díaz Álvarez Moreno Muñoz Alonso Gutiérrez Romero Navarro
+Torres Domínguez Gil Vázquez Serrano Ramos Blanco Sanz Castro Suárez Ortega Rubio Molina Delgado Ramírez Morales Ortiz Marín Iglesias
+
+[surnames, Indian]
+Devi Singh Kumar Das Kaur Ram Yadav Kumari Lal Bai
+
+[surnames, Vietnamese]
+Nguyễn Trần Lê Phạm Hoàng Huỳnh Vũ Võ Phan Trương Bùi Đỗ Đặng Ngô Hồ Dương Lý Ái An Ân Bạch Bành Bao Biên Biện Cam Cảnh Cao Cái Cát Chân Châu Chế Chiêm Chu
+Chung Chử Cổ Cù Cung Củng Cừu Dịch Diệp Doãn Dũ Dung Dư Dữu Đái Đàm Đào Đậu Điền Đinh Đoàn Đồ Đồng Đổng Đường Giả Giải Gia Giản Giang Giáp Hà Hạ Hác Hàn Hầu
+Hình Hoa Hoắc Hoạn Hồng Hứa Hướng Hy Kha Khâu Khổng Khuất Kiều Kim Kỳ Kỷ La Lạc Lại Lam Lăng Lãnh Lâm Lận Lệ Liên Liêu Liễu Long Lôi Lục Lư Lữ Lương Lưu Mã Mạc
+Mạch Mai Mạnh Mao Mẫn Miêu Minh Mông Ngân Nghê Nghiêm Ngư Ngưu Nhạc Nhan Nhâm Nhiếp Nhiều Nhung Ninh Nông Ôn Ổn Ông Phí Phó Phong Phòng Phù Phùng Phương Quách
+Quan Quản Quang Quảng Quế Quyền Sài Sầm Sử Tạ Tào Tăng Tân Tần Tất Tề Thạch Thai Thái Thang Thành Thảo Thân Thầm Thi Thích Thiện Thiệu Thọ Thôi Thủy Thư Thường
+Tiền Tiết Tiêu Tô Tôn Tông Tống Trác Trạch Tái Trang Trầm Trâu Trì Triệu Trịnh Từ Tư Tưởng Úc Ứng Vạn Văn Vân Vi Vĩnh Vu Vương Vưu Xà Xa Yên Yến In
+
+[surnames, Chinese]
+Wáng Wang Wong Vang Lǐ Li Lee Ly Zhāng Chang Cheung Liú Liu Lau Chén Ch Chan Yáng Yang Yeung Huáng Huang Zhào Chao Chiu Wú Wu Ng Zhōu Chou Chow Chau Jao Xú Hsü
+Tsui Choi Chui Tsua Sūn Sun Suen Mǎ Ma Zhū Chu Chue Hú Hu Woo Vu Guō Kuo Kwok Kuok Hé Hê Ho Hoe Lín Lin Lam Lum Gāo Kao Ko Kou Go Luó Lo Zhèng Cheng Liáng Liang
+Leung Leong Lang Leng Xiè Hsieh Tse Sòng Sung Táng Tong Xǔ Hui Dèng Teng Tang Hán Han Hon Féng Feng Fung Cáo Ts Cho Tso Chaw Péng Pang Banh Zēng Tseng Tsang
+Dong Xiāo Hsiao Siu Shiu Tián Tin Dǒng Tung Pān Poon Pun Yuán Yüan Yuen Wan Cài Choy Tsoi Toy Jiǎng Chiang Tseung Yú Yü Yu Yue Yee Dù Tu To Do Tou Yè Yeh Yip
+Chéng Ching Wèi Wei Ngai Sū Su So Lǚ Lü Lui Dīng Ting Ding Rén Jen Yam Iam Yum Lú Lu Yáo Yao Yiu Yeow Io Iu Shěn Shen Shum Sum Sham Sam Zhōng Chung Jiāng Keung
+Geung Keong Cuī Tán Tam Lù Luk Fàn Fan Wāng Wung Liào Liao Lew Leow Liew Lio Shí Shih Shek Sek Seac Seak Jīn Chin Kam Gum Wéi Wai Jiǎ Chia Ka Xià Hsia Ha Fù Fu
+Foo Fāng Fang Fong Zōu Tsou Xióng Hsiung Hung Hong Bái Pai Pak Bahk Mèng Meng Mang Qín Chun Tseun Tseon Chon Qiū Yau Iao Iau Hóu Hou Hau Hao Kong Yǐn Yin Xuē
+Hsüeh Sit Yán Yen Yim Duàn Tuan Tuen Tun Léi Lei Loi Lóng Lung Loong Lí Lai Shǐ Sze Si Táo Tow Hè Máo Mao Mo Mou Hǎo Kok Gù Ku Gōng Kung Shào Shao Shaw Sio Wàn
+Man Wǔ Qián Dài Tai Mò Mok Kǒng Xiàng Hsiang Heung Cháng Sheung Tāng Kāng Kang Yì Yik Qiáo Kiu Lài Lay Wén When Shī Xi Hóng Huhng Xīn Hsin San Sen Kē Ngo Zhuāng
+Chuang Tsong

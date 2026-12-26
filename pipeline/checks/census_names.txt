@@ -1,0 +1,53 @@
+# The commonest names in the United States: the 500 commonest first names and the 200 commonest surnames.
+# Source: U.S. Census Bureau, Frequently Occurring Surnames from the 1990 Census, files dist.male.first, dist.female.first
+# and dist.all.last (www2.census.gov/topics/genealogy/1990surnames). A work of the United States government, in the public domain.
+# tests/built.test.ts looks each of them up: it is told to be a name, or it opens a word that it also is (rose, Christian).
+
+[first]
+james john robert mary michael william david richard charles joseph thomas patricia christopher linda barbara daniel
+paul mark elizabeth jennifer donald george maria kenneth susan steven edward margaret brian dorothy ronald anthony
+lisa kevin nancy karen betty helen jason matthew gary timothy sandra jose larry jeffrey donna frank
+carol ruth scott eric stephen andrew sharon michelle laura sarah kimberly deborah jessica raymond shirley cynthia
+angela melissa brenda amy gregory anna joshua jerry rebecca virginia kathleen pamela dennis martha debra amanda
+stephanie walter patrick carolyn christine peter janet marie catherine harold frances douglas henry ann joyce diane
+alice julie carl heather teresa arthur doris gloria ryan evelyn roger joe juan cheryl jack jean
+albert jonathan katherine mildred justin terry gerald keith joan samuel ashley willie judith rose janice kelly
+lawrence ralph nicole judy christina nicholas roy kathy theresa benjamin beverly denise bruce brandon adam tammy
+irene fred harry jane wayne billy lori steve louis jeremy rachel marilyn aaron andrea kathryn randy
+eugene howard carlos louise sara anne jacqueline wanda russell bobby bonnie julia victor ruby lois tina
+phyllis norma paula annie diana martin ernest phillip todd lillian jesse emily peggy robin crystal craig
+gladys alan rita dawn connie florence shawn chris clarence edna philip sean tracy carmen johnny tiffany
+rosa earl cindy jimmy antonio bryan danny tony grace luis mike leonard stanley nathan wendy dale
+manuel curtis rodney victoria edith kim sherry josephine norman sylvia shannon sheila thelma allen ethel elaine
+ellen marjorie carrie marvin charlotte vincent glenn esther jeff jeffery monica travis chad emma jacob pauline
+juanita alfred anita lee melvin rhonda hazel amber francis kyle bradley eva debbie herbert jesus april
+frederick leslie clara jamie lucille ray joel eleanor joanne danielle valerie edwin megan alicia don gail
+michele suzanne eddie bertha darlene jill veronica erin geraldine ricky randall troy cathy lauren joann lorraine
+lynn sally barry regina alexander beatrice erica dolores bernice audrey bernard yvonne annette june leroy mario
+francisco marcus samantha clifford micheal theodore dana marion miguel oscar stacy ana renee ida jay jim
+vivian brittany holly roberta tom melanie alex calvin jeanette jon loretta yolanda laurie katie ronnie bill
+derek leon lloyd tommy alma kristen sue vanessa beth elsie warren jeanne vicki darrell jerome carla
+floyd rosemary tara leo alvin eileen terri dean gordon greg jorge tim wesley derrick dustin gertrude
+lucy pedro tonya dan ella stacey gina kristin lewis wilma zachary agnes corey jessie natalie vera
+charlene herman maurice roberto vernon bessie clyde delores arlene glen hector melinda pearl ricardo shane allison
+colleen maureen sam tamara constance georgia joy lester rick brent charlie claudia jackie lillie marcia ramon
+gilbert minnie nellie tanya tyler glenda heidi marlene gene marc courtney lydia marian viola caroline stella
+dora reginald jo angel brett ruben vickie mattie nathaniel rafael edgar milton irma maxine raul ben
+cecil chester mabel marsha myrtle christy duane franklin lena andre deanna patsy hilda elmer gwendolyn brad
+gabriel jennie nora arnold cassandra harvey leah margie mitchell nina roland ron carole jared kay naomi
+penny priscilla brandy olga
+
+[last]
+smith johnson williams jones brown davis miller wilson moore taylor anderson thomas jackson white harris martin
+thompson garcia martinez robinson clark rodriguez lewis lee walker hall allen young hernandez king wright lopez
+hill scott green adams baker gonzalez nelson carter mitchell perez roberts turner phillips campbell parker evans
+edwards collins stewart sanchez morris rogers reed cook morgan bell murphy bailey rivera cooper richardson cox
+howard ward torres peterson gray ramirez james watson brooks kelly sanders price bennett wood barnes ross
+henderson coleman jenkins perry powell long patterson hughes flores washington butler simmons foster gonzales bryant alexander
+russell griffin diaz hayes myers ford hamilton graham sullivan wallace woods cole west jordan owens reynolds
+fisher ellis harrison gibson mcdonald cruz marshall ortiz gomez murray freeman wells webb simpson stevens tucker
+porter hunter hicks crawford henry boyd mason morales kennedy warren dixon ramos reyes burns gordon shaw
+holmes rice robertson hunt black daniels palmer mills nichols grant knight ferguson rose stone hawkins dunn
+perkins hudson spencer gardner stephens payne pierce berry matthews arnold wagner willis ray watkins olson carroll
+duncan snyder hart cunningham bradley lane andrews ruiz harper fox riley armstrong carpenter weaver greene lawrence
+elliott chavez sims austin peters kelley franklin lawson

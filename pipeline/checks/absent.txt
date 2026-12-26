@@ -1,0 +1,17 @@
+# Words that must be nowhere: not on the map, in no search, no list of nearest words and no text of another card
+# except where [as word only] says so. Each was once on the map and was taken out by a reader.
+
+[words]
+childlove childlover girllove girllover boylove boylover boyloving teenophile korephilia korephile infantophile pedohebephilia mysoped paedophilophile pedosaur pedo-stache molestache 
+unrapeability rapable unrapable rapability hurtcore rapefest rapefic rapeling rerape unrape rapism frapist anthropophagolagnia dubcon noncon raptophile
+consanguinamory incestophobe incestophilia incestophile fauxcest twincest
+kwerekwere maricon bull-dagger bulldagger lezz lezzo refujew homonazi spacky retardical tardish motarded
+cvm golli upskirt downblouse futanari genitorture splooge ballbusting brojob fleshlight scatporn snuffee mamading felching fister
+judenrein gaysian peckerwood sissyish sexbot spooge ahegao creepshot facesitting pornstache cuckquean
+bizatch whorification autodarwinate akum paynim antigypsy bogtrotter theozoology hyperwhite bastardism jungalist fuzzy-wuzzy quintroon mustee
+mothertrucker wogball gwop cafreal thotty
+
+[as word only]
+# Letters or parts of other words, so only the entry itself is looked for.
+suey fg abid dinge hairyback beej gorn oik ament feeb
+k-word g-word w-word t-word p-word r-word m-word s-word b-word i-word j-word n-word f-word c-word

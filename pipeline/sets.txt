@@ -1,0 +1,15 @@
+# Words that are lettered together or not at all, in the first views of the map
+# and on the poster, so that no one is named beside a neighbour who is not. One
+# set per line. A word stands in one set only.
+white black
+Christian Jewish Muslim Hindu Buddhist Sikh
+Christianity Judaism Islam Hinduism Buddhism Sikhism
+African American Asian European Australian
+English French German Spanish Italian Russian Chinese
+man woman
+male female
+boy girl
+mother father
+husband wife
+spring summer autumn winter
+north south east west

@@ -1,0 +1,38 @@
+# Patterns that no text may match, one to a line, letter case ignored.
+
+[definitions]
+# Headings, quotations and pointers to another part of a dictionary page
+^(1[5-9]|20)\d\d,
+\b(noun|verb|adjective) sense\b
+(?<!in )\bthis (role|sense|entry)\b(?! of)
+\bpages? \d+
+\bISBN\b
+^Used other than
+\bthe above\b(?!-)
+[;.,] see also\b
+usage notes?\b.*§|see usage note
+
+[definitions and origins]
+# Cut-off texts
+^(senses?|meanings?) (referring|relating|derived|related|that)\b
+\b(particularly|specifically|especially|such as|e\.g\.|for example|in particular)[.:…]*$
+\betymology \d
+\bsee (above|below)\b
+[,;]$
+# Addresses and markup
+https?:|www\.|utm_
+\S+@\S+\.\w+
+\\[a-z]+|\{\{|\}\}|\bmathbb\b|displaystyle
+# What the map leaves out
+filter-avoidance
+\bwarrants? rape|unworthiness of being raped
+romantic love for (children|minors)
+consensual (adult )?incest
+\b(inferior|superior) races?\b
+\bnegroid|\bmongoloid (race|racial|type)
+sadomasochistic sexual activity
+cisgender woman who supports
+openly islamophobic
+see there for\b
+see that entry\b
+(quotations?|citations?) below\b

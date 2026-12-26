@@ -1,0 +1,2264 @@
+# Words that choose.py leaves out whatever their entries say. One per line, * at
+# either end stands for any letters. Case does not matter.
+#
+# This file holds slurs and coarse words, because the filter needs them. A word
+# belongs here when its best-known use is abuse and the tags in Wiktionary do
+# not say so clearly enough.
+
+[abuse]
+leatherdyke*
+dykehood
+dykeling
+dykedar
+dykedom
+summerfag*
+lulzfag*
+scifag*
+negroiz*
+negrif*
+negrof*
+benegro*
+squaw
+squawroot
+squawbush
+squawberry
+squawweed
+musquaw
+savagess
+batshitness
+fagger
+fagmaster
+*-jew
+*-rape
+*goyi*
+twot
+twots
+abo
+abos
+*arsehole*
+*asshole*
+baizuo*
+beaner*
+beeyotch*
+biatch*
+bimbo*
+bint
+bints
+*bitch*
+blow-job*
+*blowjob*
+bohunk*
+boong*
+bukkake*
+bulldagger*
+bulldike*
+bulldyke*
+*bullshit*
+bum-boy*
+bumboy*
+butt-plug*
+*buttplug*
+caffre*
+camel-jockey*
+catamite*
+*childporn*
+*chinaman
+*chinamen
+chinawoman
+chink
+chinkie*
+chinks
+chinky
+cock-suck*
+cocksuck*
+*cooch
+coochie*
+coolie*
+coon
+coonery
+cooning
+coonish*
+coons
+*cootch*
+cooze*
+*creampie*
+cuck
+cucks
+cum
+cumming
+cums
+*cumshot*
+cumslut*
+*cunt*
+dago
+dagos
+*darkey*
+darkie*
+*darky*
+dick
+dickhead*
+dicks
+dickwad*
+*dildo*
+dune-coon*
+dyke
+dykes
+dykey
+eskimo*
+esquimau*
+fag
+*faggot*
+faggy*
+faggy
+fags
+fatass*
+fatso*
+fatty-*
+feminazi*
+femoid*
+floozie*
+floozy*
+*fuck*
+gang-bang*
+*gangbang*
+gilf*
+gippo*
+*golliwog*
+gollywog*
+gook*
+goy
+goyim
+goyish*
+gringo*
+gweilo*
+gyp
+gypo*
+gypped
+gypping
+gyppo*
+half-breed*
+half-caste*
+halfbreed*
+hand-job*
+*handjob*
+heeb*
+homo
+homos
+honkie*
+honky*
+hooker*
+hori
+horis
+horsedick*
+hottentot*
+hymie*
+*hypnorape*
+incel
+inceldom
+inceldom*
+incels
+injun*
+islamonazi*
+jail-bait*
+*jailbait*
+jap
+japs
+jew-*
+jewboy*
+jewess*
+jewy
+jigaboo*
+*jizz*
+jungle-bunny*
+kaffir*
+kafir*
+kanaka*
+kiddie-porn*
+kike*
+kraut*
+kys
+ladyboy*
+lardass*
+lesbo*
+lezbo*
+lezzer*
+lezzie*
+*libtard*
+loli
+lolicon*
+lolis
+lolita*
+mestee*
+midget*
+*milf*
+mong
+mongoloid*
+mongs
+*motherfuck*
+mudslime*
+mulatt*
+*munter*
+muzzie*
+nancy-boy*
+negress*
+negrillo*
+negrito*
+negro
+negro-*
+negroes
+negrofied
+negrohead*
+negroid*
+negroish
+negrophil*
+negrophob*
+negros
+nibba*
+nig
+nig-nog*
+*nigga*
+*nigger*
+nignog*
+*nigress*
+nigs
+nizzle*
+octoroon*
+paedo
+paedos
+paki
+pakis
+pedo
+pedos
+picaninn*
+piccaninn*
+pickaninn*
+pikey*
+pikie*
+polack*
+ponce
+ponces
+poncey
+poncy
+poof
+poofs
+poofter*
+poofy
+pussies
+*pussy*
+puta
+putas
+quadroon*
+*quasirape*
+raghead*
+rape-*
+*rapebait*
+rapelay*
+raper*
+rapey
+redskin*
+retard
+retarded
+retards
+*rimjob*
+roastie*
+*sambo*
+sand-nigg*
+schvartz*
+schwarze*
+she-male*
+sheenie*
+sheeny*
+*shemale*
+shiksa*
+shikse*
+shit*
+*shit
+*shit-*
+shite*
+shits
+shitt*
+shitty*
+shota
+shotacon*
+shvartse*
+shvartz*
+*skank*
+slant-eye*
+slope-head*
+slopehead*
+*slut*
+soyboy*
+spacker*
+spastic*
+spaz*
+sperg*
+spic
+spick
+spicks
+spics
+squaw
+squaw-*
+squaws
+strumpet*
+sub-human*
+subhuman*
+thot
+thots
+tit-fuck*
+tits
+titties*
+titty*
+tosser
+towel-head*
+towelhead*
+trannie*
+*tranny*
+trollop
+trollops
+troon
+troons
+twat*
+untermensch*
+wank
+wank-*
+wanked
+wanker*
+wanking
+wanks
+wanky
+wetback*
+*wetbacks
+whitey
+whiteys
+*whore*
+wigga*
+wigger*
+wog
+woggish*
+wogs
+wop
+wops
+yid
+yiddo*
+zip-coon*
+zipperhead*
+
+# Coded forms: a letter that stands for a slur, and words about it.
+?-word
+fg
+cvm
+suey
+golli
+# Child abuse made to sound mild.
+childlove*
+girllove*
+boylove*
+boyloving
+teenophile
+korephil*
+infantophil*
+pedohebephil*
+mysoped*
+paedophilophile
+pedosaur*
+pedo-stache
+pedostache
+molestache
+nymphet*
+# Rape as a joke, a genre or a taste.
+*rapeabil*
+unrapability
+*rapable
+rapability
+hurtcore
+rapefest
+rapefic
+rapeling
+rerape
+unrape
+rapism
+frapist
+*phagolagnia
+dubcon
+noncon
+raptophil*
+snuffee
+# Incest as a taste.
+consanguinamory
+incestophob*
+incestophil*
+fauxcest
+twincest
+# Contempt for peoples and groups.
+kwerekwere
+makwerekwere
+abid
+abeed
+dinge
+maricon
+lezz*
+refujew*
+homonazi*
+spacky
+retardical*
+tardish
+motard*
+hairyback
+bastardism
+hyperwhite
+antigypsy*
+akum
+paynim*
+bogtrotter
+theozoology
+quintroon
+mustee
+fuzzy-wuzz*
+jungalist
+antimongoloid
+bizatch
+*whorif*
+# Coarse sexual terms.
+mamading
+felching
+felch
+fister
+upskirt*
+downblouse
+futanari
+genitorture
+splooge
+ballbusting
+brojob
+beej
+fleshlight
+scatporn
+gorn
+
+# More of the same, found by reading every word and text with one of these stems.
+peckerwood*
+gypsydom
+gypsylike
+faw
+*sodomit*
+sodomi?e
+sodomist
+sodomiz*
+sodomis*
+gimpy
+gaysian
+sexpot
+sexbot
+*pornstache
+spooge
+smeg
+fagot
+fagots
+feeb
+ament
+retardate
+nonretarded
+unretarded
+sissyish
+darktown
+miscegenate
+mongrelize*
+homosexualization
+pseudohomosexual*
+buggerer
+bare-arse
+bareass
+clopping
+ahegao
+creepshot
+jelqing
+sploshing
+figging
+facesitting
+kajira
+penus
+sexpo
+hnnng
+leathersex
+frot
+ucker
+autofellatio
+fingerer
+okole
+yobo
+munya
+irrumation
+big-breasted
+blerd
+supercrip
+judenrein
+shenzi
+Judeo-Masonic
+eromenos
+erastes
+manimal
+semisavage
+savagedom
+savagess
+oik
+queany
+queeny
+
+byke
+doxy
+urning
+cuckquean
+wuzzy
+costee
+dustee
+fustee
+
+# Insults with the insult washed off, and coarse words from other tongues.
+manlet
+pederast*
+paederast*
+neckbeard*
+culo
+culos
+smokeshow
+nigged
+pedophil*
+paedophil*
+gwop
+lez
+frig
+butterface
+peckerhead
+dickery
+douchey
+douchy
+douchiness
+cuckservative
+hotep
+dependa
+fash
+boner
+boners
+
+[not abuse]
+# Words that a pattern above catches by chance.
+injunct
+injunction
+injunctional
+injunctive
+injunctively
+spasticity
+snigger
+sniggers
+sniggered
+sniggering
+sniggeringly
+sniggerer
+sniggery
+milfoil
+watermilfoil
+milford
+gilford
+nibbana
+kafirin
+kafiristan
+sambol
+spaza
+bereshit
+parikshit
+pussyfoot
+pussyfooted
+pussyfooter
+pussyfooting
+pussytoes
+beanery
+heebie
+heebie-jeebies
+shittah
+shittim
+shittimwood
+spergula
+scooch
+mishit
+krautrock
+scunthorpe
+schwarzenegger
+schwarzenberg
+pussycat
+pussy-cat
+twattle
+twattler
+niggard
+niggardly
+niggardliness
+nymphet
+hooker
+dyke
+
+[junk]
+kindergarden
+Slytherin
+Hufflepuff
+Gryffindor
+Ravenclaw
+erratas
+gwolla
+mameluke
+gett
+webdev
+gamedev
+sumtotal
+lightwater
+maddog
+buckethead
+bidness
+diff'rent
+obstinence
+hydroxyderivative
+vinylcarbene
+aryloxyphenoxypropionate
+acylphosphine
+dodecylsulfate
+heavyhanded
+openhanded
+radiotransmitter
+lengthly
+poorboy
+eventhough
+weightloss
+stockmarket
+sportscar
+bonafide
+leftwing
+homerun
+oldschool
+dancefloor
+ofer
+shup
+breastmilk
+stillwater
+morningstar
+freekick
+icecream
+airforce
+machinegun
+downpayment
+horseracing
+masterplan
+dreamhouse
+comeouter
+et
+uk
+ur
+su
+dei
+mich
+nis
+yr
+ight
+dass
+hoi
+nou
+german
+jr
+muh
+ure
+telepathetic
+helicopt
+eevn
+palateable
+myselves
+semitrivial
+becare
+nerven
+killshot
+wallbang
+belikely
+futurely
+politicalness
+technipion
+prehorse
+hun
+# Short scraps whose frequency belongs to other languages, abbreviations or
+# names, and names that Wiktionary also lists with an unrelated sense.
+al
+de
+re
+la
+ed
+a-i
+is-a
+to-be
+adele
+alan
+alzheimer
+amex
+apollo
+atari
+austin
+bosch
+brahms
+cadillac
+casanova
+coachella
+descartes
+elisabeth
+eminem
+figaro
+golgi
+grammy
+haskell
+judy
+laguna
+landsat
+lausanne
+leica
+macmillan
+maimonides
+maria
+mercator
+mitsubishi
+motorola
+netflix
+nickelodeon
+oreo
+paso
+pepe
+perl
+picard
+ponzi
+pradesh
+rothschild
+rockefeller
+sandinista
+scala
+soyuz
+stanley
+strat
+tanya
+tupperware
+turing
+voldemort
+wii
+xbox
+sc
+sp
+cl
+af
+tt
+ll
+min
+des
+pak
+br
+ge
+ga
+el
+ave
+mag
+vol
+hist
+tg
+sf
+bt
+mbps
+t-top
+oriental
+judah
+gandhi
+merc
+alabama
+ottawa
+delaware
+tarantino
+gollum
+mohammedan
+barabbas
+calgary
+omaha
+m-business
+nov
+ben
+val
+yu
+jo
+wu
+eng
+di
+da
+der
+del
+est
+und
+le
+ne
+na
+se
+hi-fi
+te
+wi
+lb
+ac
+os
+ma
+fi
+po
+ea
+ha
+st
+li
+si
+bo
+ou
+ob
+ep
+dl
+var
+hon
+ta
+oo
+ee
+io
+ja
+od
+ci
+sie
+ber
+cor
+ju
+qu
+cp
+ao
+eo
+bp
+bbl
+gg
+mer
+gt
+mem
+ith
+wel
+ner
+foi
+ele
+oe
+hu
+wer
+fil
+dba
+vt
+aff
+nia
+ase
+gen
+ree
+vel
+ult
+lil
+cal
+pes
+att
+fra
+ary
+sia
+tai
+tur
+lai
+nom
+dum
+dee
+bal
+wor
+ber
+som
+che
+mal
+ich
+mia
+wo
+mo
+pe
+ri
+ba
+ka
+wa
+ko
+sho
+sen
+kai
+tak
+wat
+ron
+uno
+rin
+rei
+com
+dis
+tor
+lat
+ama
+ard
+sor
+chan
+alma
+tate
+ming
+vera
+pol
+ibn
+ext
+sandland
+klooch
+klootch
+poge
+suckhole
+butt-ugly
+Hyundai
+Wiimote
+gmail
+G-mail
+skype
+fanta
+pampers
+nork
+cheb
+jubbly
+bubby
+
+[form]
+stank
+elements
+heads
+hearts
+clubs
+points
+studies
+speaking
+reporting
+# Inflected forms that keep a small sense of their own. The search leads to the
+# dictionary word instead.
+said
+becoming
+coming
+knowing
+wanted
+hung
+times
+looks
+doing
+going
+taking
+trying
+seeing
+men
+mice
+minutes
+days
+teeth
+beans
+rocks
+cans
+cheeks
+goin
+comin
+hath
+gentlemen
+marines
+butchers
+lars
+
+[keep]
+punk
+barbarian
+infidel
+amigo
+autistic
+queer
+ass
+Jew
+# Words that stay with their other senses, though the main one is tagged as
+# derogatory and dropped.
+hell
+fool
+nut
+cookie
+blonde
+mommy
+grandma
+grandpa
+brat
+spinster
+wench
+miser
+snob
+skunk
+slum
+hippo
+baboon
+leprechaun
+trucker
+copycat
+kebab
+drunkard
+philistine
+simpleton
+alimony
+moralist
+aesthete
+caveman
+chauvinist
+harlot
+trafficker
+sympathizer
+wimp
+drifter
+luddite
+hothead
+slowpoke
+elitist
+profiteer
+warmonger
+careerist
+mecca
+tart
+invalid
+pseudo
+chump
+nincompoop
+milquetoast
+egghead
+klutz
+bobblehead
+geezer
+gramps
+windbag
+killjoy
+fanboy
+weirdo
+wannabe
+carpetbagger
+handmaiden
+fruitcake
+dauber
+oaf
+yokel
+copperhead
+softy
+slob
+transgender
+effeminate
+brainiac
+barfly
+slumlord
+chimp
+normie
+loudmouth
+cocked
+shorty
+abortionist
+fat
+teeth
+petty
+semi
+fed
+crusader
+roger
+stones
+nuts
+beans
+bits
+apples
+sticks
+boots
+rocks
+causeway
+bacteria
+cockroach
+crabs
+goo
+grinch
+quack
+mutt
+mongrel
+cabal
+conch
+bunk
+snit
+fascism
+fascist
+neoliberalism
+globalist
+statism
+moralism
+sophist
+specialize
+heavy-handed
+high-concept
+write-in
+brain-dead
+screwed
+flipping
+crawfish
+saccharine
+clickbait
+buzzword
+idiocy
+toots
+ween
+heavy
+scheming
+rah
+whang
+denialist
+junkie
+touchy-feely
+navel-gazing
+colossus
+bavin
+canaille
+canoodler
+chank
+clacker
+clem
+crapaud
+dangler
+defoul
+diker
+dingus
+dominator
+ebon
+effable
+falsie
+gleet
+gripple
+moke
+mucky
+partridgeberry
+quickie
+shafty
+slattern
+sloven
+stonker
+streel
+switchy
+tush
+twink
+wienie
+wifie
+womanish
+fack
+limmer
+tosspot
+fanciable
+moll
+
+[short]
+# Short forms that live as words of their own, with what they are short for.
+bike: bicycle, motorbike
+exam: examination
+math: mathematics
+maths: mathematics
+dorm: dormitory
+stats: statistics
+mayo: mayonnaise
+condo: condominium
+limo: limousine
+chemo: chemotherapy
+sis: sister
+spec: specification
+tarp: tarpaulin
+grad: graduate
+kilo: kilogram
+congrats: congratulations
+uni: university
+amp: ampere, amplifier
+promo: promotion
+meds: medication
+
+[lead]
+hoes: hoe
+sargent: sergeant
+grammer: grammar
+thier: their
+kindergarden: kindergarten
+dr: doctor
+alot: lot
+ramps: ramp
+canvassing: canvass
+dings: ding
+faints: faint
+med: medicine
+kegs: keg
+snaps: snap
+bested: best
+beefing: beef
+erratas: errata
+lent: lend
+mameluke: Mamluk
+stank: stink
+bidness: business
+diff'rent: different
+obstinence: obstinacy
+lengthly: lengthy
+# Forms that no entry connects, and the word that a search for them shows.
+tv: television
+ok: okay
+goddamn: damn
+dammit: damn
+damnit: damn
+goddammit: damn
+farthest: far
+xmas: Christmas
+prof: professor
+prob: probably
+probs: probably
+approx: approximately
+dept: department
+govt: government
+esp: especially
+def: definitely
+cos: because
+cus: because
+cuz: because
+pls: please
+plz: please
+thx: thanks
+rec: recreation
+specs: spectacles
+combating: combat
+gonna: go
+everytime: every
+porn: pornography
+porno: pornography
+bi: bisexual
+info: information
+doc: doctor
+esq: esquire
+aunty: aunt
+smokey: smoky
+dis: diss
+cattywampus: catawampus
+gunna: go
+imma: I
+shoulda: should
+woulda: would
+coulda: could
+palateable: palatable
+myselves: myself
+goin: going
+comin: coming
+hath: have
+gentlemen: gentleman
+yr: year
+ur: your
+butchers: butcher
+marines: marine
+feb: February
+jan: January
+apr: April
+aug: August
+sep: September
+oct: October
+nov: November
+dec: December
+jul: July
+jun: June
+tue: Tuesday
+tues: Tuesday
+thu: Thursday
+thurs: Thursday
+fri: Friday
+assn: association
+ave: avenue
+blvd: boulevard
+capt: captain
+gov: governor
+gen: general
+sgt: sergeant
+lt: lieutenant
+sr: senior
+sen: senator
+mr: mister
+mrs: missus
+ltd: limited
+inc: incorporated
+corp: corporation
+etc: etcetera
+vs: versus
+pres: president
+conf: conference
+ft: foot
+lb: pound
+lbs: pound
+kg: kilogram
+km: kilometer
+cm: centimeter
+mm: millimeter
+mg: milligram
+kw: kilowatt
+kwh: kilowatt-hour
+mhz: megahertz
+hz: hertz
+khz: kilohertz
+ghz: gigahertz
+oz: ounce
+hr: hour
+hrs: hour
+secs: second
+bbq: barbecue
+incl: include
+pvt: private
+abt: about
+st: street
+mt: mount
+univ: university
+pg: page
+qb: quarterback
+ofc: office
+ppl: people
+yd: yard
+sq: square
+lang: language
+gov't: government
+noone: nobody
+sayin: say
+thinkin: think
+tryin: try
+workin: work
+feelin: feel
+runnin: run
+havin: have
+movin: move
+mornin: morning
+waitin: wait
+walkin: walk
+sittin: sit
+somethin: something
+playin: play
+lookin: look
+rockin: rock
+freakin: freak
+lovin: love
+looney: loony
+philippine: Filipino
+min: minute
+sec: second
+vol: volume
+mag: magazine
+sept: September
+chem: chemistry
+cds: CD
+dvds: DVD
+djs: DJ
+macintosh: mac
+midlands: midland
+pics: pic
+ors: or
+lumbers: lumber
+easters: Easter
+bulkiest: bulky
+strangest: strange
+binged: binge
+binging: binge
+parsons: parson
+indies: indie
+hays: hay
+franks: frank
+helms: helm
+youngs: young
+danker: dank
+chinas: china
+harries: harry
+brits: Brit
+grimes: grime
+starks: stark
+yer: your
+ref: referee
+hon: honorable
+fam: family
+alumni: alumnus
+laid: lay
+ying: yin
+cruces: crux
+refs: referee
+luv: love
+wot: what
+vid: video
+doth: do
+ta: thanks
+thy: your
+thru: through
+dem: them
+dat: that
+aint: be
+mls: milliliter
+ax: axe
+ml: milliliter
+lil: little
+umm: um
+uhm: um
+uhh: uh
+op: operation
+ops: operation
+qi: chi
+sim: simulation
+yeh: yeah
+rah: hurrah
+ha: hah
+wat: what
+wha: what
+teh: the
+lotta: lot
+bla: blah
+mol: mole
+ve: have
+ya: you
+ma: mama
+num: number
+tel: telephone
+nom: nomination
+lat: latitude
+soo: so
+
+[same]
+boggard: boggart
+röntgen: roentgen
+négligée: negligee
+liquified: liquefied
+# Pairs that Wiktionary treats as two words though they are two spellings of one.
+gray: grey
+disc: disk
+burka: burqa
+hippy: hippie
+pitta: pita
+jackknife: jack-knife
+stygian: Stygian
+meagre: meager
+hiccupping: hiccuping
+crenellated: crenelated
+tranship: transship
+tesselated: tessellated
+pokey: poky
+ciggy: ciggie
+dearie: deary
+amphitheater: amphitheatre
+hommage: homage
+Koran: Qur'an
+scepter: sceptre
+centimeter: centimetre
+marvellous: marvelous
+skilful: skillful
+signalling: signaling
+advisor: adviser
+aeroplane: airplane
+saber: sabre
+looney: loony
+
+[apart]
+juice
+jill
+ariel
+nobel
+vail
+dido
+wicklow
+gogol
+axel
+challis
+keat
+segway
+shepard
+creedence
+congo
+nesh
+nash
+# Words that only look like another spelling, or a misspelling, of the word Wiktionary names.
+fait
+clime
+ween
+virial
+preform
+dink
+dateline
+nao
+costumer
+stich
+defiantly
+dependant
+defusion
+doner
+legendry
+glycin
+straiten
+irrupt
+alligation
+deethylation
+littery
+syncratic
+androgenous
+adsorbance
+homonomous
+metaphysial
+immerge
+psychotrophic
+invertedly
+preseeding
+phosphonylation
+coily
+sialated
+symbiontic
+guacho
+fissibility
+nationist
+austinite
+toxology
+palmitylation
+potator
+heterogonous
+unpredicatable
+lental
+our
+heterologus
+grille
+dowse
+homey
+yack
+titchy
+ellipsoidal
+crumby
+rotatory
+wallahi
+dis
+Id
+id
+untilled
+unfilled
+unpolled
+unpalled
+unballed
+unstalled
+refilling
+rolled
+antistalling
+unsoured
+unscoured
+nonscourable
+expertise
+woulder
+mourn
+autotrophic
+prototrophic
+acidotrophic
+paraesthesis
+camelot
+mic
+uck
+
+[lower]
+# Ordinary words that are mostly printed with a capital, as part of a name.
+congress
+senate
+senator
+gazette
+philharmonic
+polytechnic
+valkyrie
+carboniferous
+biennale
+internet
+earth
+sun
+moon
+president
+congressman
+pope
+greyhound
+swami
+
+[upper]
+# Kept as they are with a capital, whatever the rules on names say.
+bible
+mercury
+venus
+mars
+jupiter
+saturn
+uranus
+neptune
+pluto
+may
+february
+halloween
+arctic
+viking
+quran
+himalayan
+argentinian
+yugoslav
+appalachian
+aussie
+brexit
+pilates
+olympics
+midwestern
+whig
+eid
+tao
+unitarian
+pleistocene
+holocene
+miocene
+pliocene
+eocene
+oligocene
+devonian
+silurian
+ordovician
+carboniferous
+mesozoic
+cenozoic
+paleozoic
+capricorn
+edwardian
+tudor
+lent
+santa
+charlie
+panama
+norfolk
+midwest
+charleston
+bluetooth
+sherlock
+windsor
+romeo
+suffolk
+brit
+winchester
+morse
+waterloo
+reich
+cheshire
+ferris
+samson
+bordeaux
+frankenstein
+labrador
+cain
+broadway
+gestapo
+goliath
+herr
+klan
+morgan
+munro
+savoy
+shetland
+tarzan
+zimmer
+illuminati
+eurozone
+molotov
+yorkshire
+vulcan
+semitism
+sabine
+cd
+dvd
+dj
+cv
+diy
+vip
+gif
+asap
+lol
+rapanui
+
+[spared]
+# Plain, legal and medical words for grave things. The rules on what a sense may
+# say do not apply to them; the rules on tags do.
+rape
+raped
+rapist
+rapeseed
+molest
+molester
+molestation
+incest
+incestuous
+incestuously
+nonincestuous
+hebephilia
+ephebophilia
+antirape
+dedovshchina
+gonadarche
+latency
+nickeline
+societalization
+speakout
+mamzer
+masturbate
+masturbation
+prostitute
+brothel
+bordello
+coitus
+coition
+buttocks
+testis
+genital
+genitals
+genitalia
+menstrual
+gonopore
+rump
+piloerection
+mastalgia
+stallage
+milt
+testicle
+hydrocele
+fart
+sperm
+lesbian
+gay
+sex
+pornography
+
+[sense]
+# Single senses that are left out though their tags give no reason: the word, then how the sense begins.
+grey: Synonym of coloured
+gray: Synonym of coloured
+shutdown: An autistic
+milkman: A black man
+hooknose: Someone with
+torta: An overweight
+amigo: Mexican
+backwoodsman: An uncivilized
+cuckold: A man who is attracted
+kathoey: A effeminate
+heathen: An uncultured
+barbarian: An uncivilized
+Aryan: A person of Caucasian
+Aryan: A Caucasian racist
+Aryan: Pertaining to Caucasian racists
+Aryan: Pertaining to the Caucasian
+outdate: To date someone
+redbone: An African American
+freshie: A new immigrant
+queenhood: Racially charged
+Hindu: A person of Indian
+libre: A free
+heavy: A doorman
+incest: Romantic
+uncircumcised: Not Jewish
+lizard: A person who idly
+moll: A girlfriend
+moll: A female companion
+squarehead: A foreigner
+belle: A black femme
+eastern: Oriental
+infidel: An openly
+gypsy: A sly
+gypsy: A person with a dark
+booby: Stupid
+domination: A fetish
+preventive: A contraceptive
+wench: A black
+wench: A promiscuous
+moll: A prostitute
+moll: A female fan
+train: An act wherein
+stalag: A genre
+usable: homosexual
+playroom: A room dedicated
+cottage: A meeting
+downtown: Heroin
+excited: Having
+strapless: The penis
+cottage: A public lavatory
+nameless: Vulva
+natal: Of or relating to the buttocks
+cottontail: A person with
+hatchling: A person who has
+otter: A hairy man
+taco: A yellow stain
+month: A woman's period
+she: The Catholic
+young: advanced in age
+teacher: The index
+interesting: Pregnant
+trespass: sin
+sleigh: Sly
+max: Gin
+max: An extreme
+yeet: A type of dance
+swaybacked: Old
+fuddled: I was about
+fuddled: Ralph
+internet: A fictitious
+internet: Internet access
+ad: Advantage
+paddy: Low
+tho: The (plural
+tho: When
+Jewish: The Hebrew
+better: Greater
+Latin: A person from
+Sunday: Describes
+French: The ability
+pointblank: point-blank
+seedcorn: Seed corn
+ufo: A UFO
+paddy: A stevedore
+batty: The buttocks
+cutter: A person who practices
+pimp: A man who can
+madam: A conceited
+bisexual: A person
+sexual: Pertaining to sexuality as
+pathic: Synonym of bottom
+savagery: Savages collectively
+cuckold: To make a cuckold or cuckquean
+maidenhair: A woman's pubic
+boba: A breast
+casaba: The adult
+partier: One who takes part in "party
+aristo: A wealthy
+lollygag: To fool around, esp
+soapy: An erotic
+doable: Worthy of
+bedded: Having lots
+balling: Involving
+boo-boo: Feces
+thirsty: One who is
+tasty: Appealing; when
+vixen: A wife
+tanuki: A folkloric
+dingleberry: Dried
+anovulation: The act of ovulation
+rejoice: To have (someone)
+sard: To have
+ternary: A group of three things; a trio, threesome
+edger: One who practises
+sixty-nine: A sex
+uke: A passive
+bottlefeeding: Feeding with human
+textual: Pertaining to text messages
+slackness: A subgenre
+stallion: A very virile
+potential: Irrotational
+potential: irrotational
+summer: A person
+summer: Someone
+right: This arrow
+anti: A torsion
+Dr: debit
+Dr: Debit
+lightning: Gin
+juniper: Gin
+chunky: Fat
+bung: sometimes
+swami: A Hindu religious idol
+omelet: A form of shellcode
+omelette: A form of shellcode
+
+[small]
+# Words that are printed far more often as names, and that stay with a small letter.
+bailey
+dixie
+hogan
+madras
+brad
+chad
+whitehead
+kremlin
+hurst
+bowman
+mulligan
+dalton
+gabby
+manny
+sheila
+guernsey
+hurley
+yorker
+mahatma
+genoa
+charlotte
+uzi
+medina
+abigail
+merle
+lutz
+jaffa
+foley
+josh
+anna
+underwood
+greenwood
+southland
+popper
+dieter
+spooner
+hatcher
+kitchener
+luger
+moulin
+guildhall
+winkle
+busby
+landau
+scrooge
+balboa
+colleen
+gemma
+mavis
+mercer
+calumet
+fitch
+holt
+garth
+seton
+solon
+clough
+patten
+faraday
+maxwell
+lambert
+tilbury
+jess
+chapman
+shriver
+muller
+cooper
+
+[named]
+# Words kept with a capital that are printed far more often as names of people and
+# places. A thirtieth of the count is taken to be the word's own.
+Bordeaux
+Cain
+Charleston
+Charlie
+Cheshire
+Ferris
+Frankenstein
+Labrador
+Molotov
+Morgan
+Morse
+Munro
+Norfolk
+Panama
+Reich
+Romeo
+Samson
+Savoy
+Sherlock
+Shetland
+Suffolk
+Tarzan
+Waterloo
+Winchester
+Windsor
+Yorkshire
+Zimmer
+
+[not beside people]
+# Words that are not listed as near to a people, a faith or the disabled.
+hillbilly
+redneck
+extremism
+extremist
+terrorist
+terrorism
+jihadist
+fanatic
+fanaticism
+heathen
+heathenish
+infidel
+savage
+barbarian
+cripple
+crippled
+
+[disabled]
+# Words of disability, guarded in the same way.
+disabled
+disability
+handicapped
+handicap
+paraplegic
+quadriplegic
+tetraplegic
+amputee
+wheelchair
+deaf
+blind
+autistic
+epileptic
+
+[name with its capital]
+# Names that are also a common form of a word: mats is the plural of mat, and Mats a Swede.
+mats
+brooks
+burns
+shams
+sargent
+grammer
+thier
+
+[no name]
+# Not answered as names, since something else is meant more often.
+hick
+tonk
+blackie
+chucky
+pizzagate
+redman
+
+[name]
+# Names that would lead to a word, and that nobody means as one.
+ares
+fortnite
+lolita
+fanny
+les
+dick
+slytherin
+hufflepuff
+gryffindor
+ravenclaw
+hans
+lars
+wes
+karin
+carmen
+jo
+al
+ed
+ben
+eva
+alan
+delores
+abe
+
+[no lead]
+# Old spellings, forms and sounds of a word that hardly anybody means who types them: a name, a foreign word
+# or another word. Of three letters and fewer, only inflected forms and the leads listed above are kept.
+neuro
+ares
+kris
+nam
+uri
+dui
+los
+pos
+uts
+het
+ces
+ani
+gan
+fas
+sion
+shat
+entre
+cheng
+chi
+tron
+salah
+bama
+masse
+faire
+fung
+farr
+dhoni
+moma
+nara
+hist
+foote
+tana
+parc
+parte
+sein
+brest
+towne
+grosse
+bowe
+frome
+iver
+kandi
+neet
+rika
+tash
+keri
+sade
+cris
+aime
+mille
+dede
+puss
+peri
+garde
+wich
+knick
+raine
+cair
+boku
+eller
+aline
+grasse
+mota
+taki
+chambre
+nala
+leche
+clinique
+crowne
+kwai
+cima
+trop
+destin
+ouse
+shipp
+marchant
+gabba
+cann
+sema
+groupe
+katara
+wast
+lyne
+chih
+kray
+perce
+pata
+asterix
+keef
+tigre
+shure
+seale
+colter
+musique
+noona
+arti
+geng
+nett
+thei
+soule
+smoak
+rayne
+reve
+goan
+warr
+delph
+colle
+dyna
+pris
+grote
+legge
+colum
+ende
+limon
+signe
+chor
+chik
+umbridge
+rais
+bott
+tyme
+philosophie
+shee
+partie
+katsina
+sonne
+weare
+succ
+atar
+chace
+bega
+marke
+orde
+bosa
+bayt
+maye
+piso
+niet
+vali
+sarai
+chie
+burne
+moga
+kage
+figo
+bourg
+thur
+dich
+darke
+corne
+qanon
+douma
+moyo
+varia
+spie
+gekko
+kosmos
+aker
+mulla
+kail
+cott
+ordre
+halla
+botton
+kaif
+downe
+lettre
+aske
+affaire
+coronel
+fixe
+eugh
+tanna
+helter
+leven
+leben
+mando
+depo
+azur
+aire
+dura
+henning
+volta
+radeon
+digg
+deere
+goode
+thicke
+rukh
+nono
+lata
+liddle
+modell
+meester
+songz
+quidditch
+
+[guarded]
+# Peoples and faiths that peoples.txt does not list, guarded in the same way.
+Appalachian
+Wahhabi
+Salafi
+
+[by definition]
+# Words whose coarse sense is off their card. They are placed by the text that is left, not by the vector, which knows the other sense.
+tit
+hooker
+butt
+horny
+pecker
+humping
+slapper
+licker
+lech

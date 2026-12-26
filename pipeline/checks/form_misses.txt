@@ -1,0 +1,109 @@
+# Of all inflected forms of the 20,000 commonest words, by Wiktionary's tables (inflected.txt.gz), those that do not open
+# the word whose table they are in, what they open, and why. A test fails when another one misses, or one of these does no more.
+
+[a name]
+# Printed and typed as the name of a person or a place, and answered so.
+Hans: a name
+Laos: a name
+akins: a name
+appling: a name
+aras: a name
+basser: a name
+bayer: a name
+blanding: a name
+branning: a name
+bunning: a name
+charing: a name
+chas: a name
+childs: a name
+clausing: a name
+corning: a name
+crooker: a name
+dearing: a name
+dilling: a name
+dunning: a name
+dyce: a name
+fickling: a name
+galen: a name
+gan: a name
+girling: a name
+gladding: a name
+glidden: a name
+golder: a name
+golding: a name
+gooding: a name
+gus: a name
+harding: a name
+hillier: a name
+hocking: a name
+kans: a name
+keeling: a name
+kent: a name
+lessing: a name
+los: a name
+maler: a name
+malling: a name
+mannering: a name
+maria: a name
+meeker: a name
+meeks: a name
+mees: a name
+modder: a name
+morales: a name
+nils: a name
+paris: a name
+pleasants: a name
+rainier: a name
+redding: a name
+rosing: a name
+sager: a name
+shanker: a name
+sonning: a name
+soyer: a name
+stallings: a name
+strang: a name
+strayer: a name
+sumy: a name
+swisher: a name
+waring: a name
+weller: a name
+winninger: a name
+worthen: a name
+worthing: a name
+wung: a name
+
+[the same letters]
+# Two cards differ by a capital or an accent only, and the form opens the other one.
+Contés: conte
+Frenched: frenched
+Frenching: frenching
+Gas: gas
+Greeking: greeking
+Mons: mons
+Moros: moros
+cafés: cafe
+cliched: clichéd
+mars: Mars
+
+[another word meant]
+# The form belongs first to another word (halved to halve, not to half), or stands for a commoner one (specs).
+Is: be
+Marses: master
+Travellers: traveler
+doth: do
+enveloped: envelop
+enveloping: envelop
+girlies: girlie
+halved: halve
+precised: precis
+precises: precis
+precising: precis
+pres: president
+specs: spectacles
+wist: wis
+wot: what
+
+[letters that stand for something else]
+# Left without an answer.
+abid: nothing
+ani: nothing

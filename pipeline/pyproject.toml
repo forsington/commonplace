@@ -1,0 +1,17 @@
+[project]
+name = "commonplace-pipeline"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fonttools[woff]>=4.69.1",
+    "numba>=0.68.1",
+    "numpy>=2.5.5",
+    "orjson>=3.13.0",
+    "pillow>=13.0.0",
+    "pytest>=9.2.0",
+    "reportlab>=5.2.0",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "umap-learn>=0.6.1",
+    "wordfreq>=3.1.1",
+]

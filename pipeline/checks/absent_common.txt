@@ -1,0 +1,238 @@
+# Of the 30,000 commonest English words by wordfreq, those that are neither on the map nor lead to a word on it, and why.
+# test_common.py fails when a word goes missing that is not here, and when one listed here has come back.
+
+[names]
+# People, places, firms, brands, teams and works, and what belongs to them. The map holds words, not names.
+aaron abbott abby abc's abdel abdul abdullah abe abel abercrombie aberdeen abraham abrams abuja accra achilles acosta acton adam adam's adams addis addison
+adelaide adele aden aditya adler adnan adolf adrian adriana affleck afghanistan africa africa's agatha agnes aguero ahmad ahmed ahmedabad ahn aidan aiden aiken
+aimee airbnb aisha ajax ajay akbar akira akron alabama aladdin alain alam alameda alamo alaska alastair albania albany albert alberta alberto albion albuquerque
+alden aldo aldrich aldridge alec alejandro aleppo alessandro alex alex's alexa alexander alexandra alexandre alexandria alexei alexis alfie alfonso alfred
+alfredo algeria algiers ali ali's alia alice alicia alison alistair allah allan allegheny allen allen's allie allison alma alonso alonzo alton alvarez alves
+alvin alyssa alzheimer's amanda amazon.com ambrose amelia america america's americana americas amex amherst amin amit amman amos amsterdam amtrak amy anaheim
+anakin anand anastasia anders andersen anderson anderson's andhra andi andre andrea andreas andrei andres andrew andrew's andrews andromeda andré andy anfield
+ange angela angelina angelo angie anglia angola aniston anita ankara ann annapolis anne annette annie antarctica anthony antifa antigua antioch antoine
+antoinette anton antonia antonio antony antrim antwerp anwar anya anzac apollo appleton aquinas aquino arabia archibald archie arden argentina argo argos ariana
+ariel aristotle ariz arizona arjun arkansas arkham arlington armageddon armand armani armenia armstrong arnold aron arsene artemis arthur arthur's artie arturo
+arundel arya ashe asheville ashford ashland ashley ashraf ashton asia asia's assad assam assange aston astoria astra astrid asus aswell atari athena athens
+atkins atkinson atlanta atlantis atletico atwood aubrey auckland audi audrey augusta augustine augustus aung auschwitz austen austin australia australia's
+austria ava avalon avery aviv avon axel ayr ayrshire azerbaijan aziz babcock babylon bach baden baek baghdad bahamas bahrain bain baines baird baja bakersfield
+baku bal baldwin balfour bali ballard balochistan baltimore bama banco bancroft bangalore bangkok bangladesh bangor bannon baptiste barack barbados barbara
+barbie barbour barca barcelona barclay barclays barkley barlow barnard barnett barnsley barr barrett barrie barron barry bart bartholomew bartlett barton basel
+bashir bassett bateman bathurst bauer baum bavaria baxter bayern bayley baylor bbc's bea beal beale beasley beatles beatrice beatty beaufort beaumont bebe becca
+beckett beckham becky bedford beethoven beijing beirut beit belarus belfast belgium belgrade belinda belize bella bellamy bellevue belmont ben ben's benedict
+benfica bengal bengals benghazi benin benjamin benji benn bennet bennett benny benoit benson bentley benton bergen bergman berkeley berkshire berlin berman
+bermuda bern bernadette bernard bernardino bernardo bernie bernstein bert bertha bertie bertrand berwick bess bessie beth bethany bethel bethesda bethlehem
+betsy bette betts betty beverley beverly beyonce beyoncé bezos bharat bhutan bianca biden bieber bieber's bien bihar billie bingham birmingham bismarck bit.ly
+blackburn blackhawks blackpool blackstone blackwell blackwood blaine blair blake blanchard blanche blanco bloomberg bloomfield bloomington blount bobo boca
+boeing bohemia boise bolivia bolton bombay bonaparte bonn bonnie bono boone borden borg boris borneo borussia bosch bose bosnia boston boston's botswana
+bournemouth bowen boyce boyd boyle bradbury bradford bradley bradshaw brady bragg brandi brandon brandt branson brasil braun braxton brazil brazil's bree brees
+breitbart bremen brenda brendan brendon brennan brent brentwood bret brett brewster brian brice bridgeport bridget bridgewater briggs brigham brighton brisbane
+bristol britain britain's britannia britney britt brittany britton brixton brodie brody brom bromley bromwich bronson bronx brooke brookings brooklyn broward
+browne bruce brunei bruno brunswick brussels brutus bryan bryant bryce bryn bryson bubba buchanan bucharest buckingham buckinghamshire buckley bucky bucs
+budapest buffett buick bulgaria bundesliga bundy burbank burberry burkina burlington burma burnett burnham burnley burrell burroughs burt burton busan busch
+buzzfeed byrd byrne byron cabo cabot cabrera cadillac caesar caesars cahill caine cairo caitlin caitlyn cal calais calcutta calder caldwell caleb calgary
+calhoun cali california california's callahan callie callum calvert calvin camaro cambodia cambridge cambridgeshire camden cameron cameron's cameroon camilla
+camille campbell campbell's camry canaan canadiens canberra candace candice canucks capcom capri cara caracas cardiff carey carl carla carleton carlin carlisle
+carlo carlos carlson carlton carly carlyle carmel carmelo carmen carmichael carnegie carney caro carole carolina caroline carolyn carr carrick carrie carrington
+carroll carson carthage cartier cary casablanca casey casper cass cassandra cassidy cassie castillo castro catalina catalonia catherine cathy cato caucasus
+cavendish cayman cebu cecil cecilia cedric celia celine cena centro cesar ceylon chadwick chalmers chan chandra chanel channing chao chaplin charles
+charlottesville charlton chatham chattanooga chavez che chechnya chelmsford chelsea chelsea's cheltenham chen cheney cheng chennai cher chernobyl cheryl
+chesapeake chet cheung chevrolet chevy chiang chicago chicago's chichester chico chile chinatown chloe cho choi chomsky chong chopra chris chrissy christchurch
+christensen christi christie christie's christina christine christophe christopher christy chrysler chun chung churchill cincinnati cinderella cindy citi civ
+clair claire clancy clara clare claremont clarendon clarissa clark clark's clarke clarkson claude claudia claudio claus clayton clearwater clegg clem clemens
+clemson cleo cleopatra clermont cleveland clifford clifton clint clinton clinton's clintons clive clooney clyde cnn's coachella cobain cobb cochran cochrane
+cody cohen cohn colbert colby colchester coldplay coleman colin collin collingwood collins colombia colombo colorado colton columbia columbus comcast comey
+compton conan confucius cong congo conley connecticut connelly connie connolly connor connors conor conrad conroy constance constantine constantinople conway
+cooke copa copeland copenhagen cor cora corbett corbin corbyn corey corinne corinth cornelius cornell cornwall cortez cory cosby costco costello coulson
+courtney coutinho coventry covington cowan cowell cox craig cranston crawford crawley cray crete crimea cristiano cristina croatia crockett cromwell crosby
+crowe crowley croydon cruz cuba cullen cumberland cumbria cummings cunningham cuomo curran currie curtis custer cynthia cyprus cyril cyrus czechoslovakia dade
+dahl dak dakar daley dallas damascus damian damien damon dani daniel daniel's danielle daniels danny dante danube danville dara darby darcy darius darlington
+darrell darren darryl darth dartmouth darwin daryl davao dave davey david david's davidson davies davis davison davos davy dawkins dawson dax dayton daytona
+deadpool dearborn debbie deborah debra decatur declan dee del delaney delaware delhi delia della deloitte delphi dempsey deng denise denmark dennis denny denton
+denver denzel depp derbyshire derek derry desmond detroit deutsch devin devine devlin devon devonshire dewey dhaka diablo diana diane dianne diaz dick dicaprio
+dickens dickinson dickson diego diem dietrich dillon dimitri dina dinah dion dior disney disney's disneyland dix dixon django djokovic dmitry dobbs dobson dodd
+dogg doha doherty dolan domingo dominic dominique donald donaldson doncaster donetsk donnelly donnie donny donovan dora dorchester doris dorothy dorset dorsey
+dortmund doug dougie douglas douglass dow downey doyle dracula dresden dreyfus driscoll drummond duane dubai dublin dubois dudley duffy duluth dum dumbledore
+dumfries dunbar duncan dundee dunham dunkirk dunlop dunn dunne dupont duran durant durban durham dustin dutton duval dwayne dwight dwyer dy dylan dyson earle
+eastenders eastman easton eastwood eaton ebay ecuador eddie edelman edgar edinburgh edison edith edm edmond edmonton edmund edmunds edna edo eduardo edward
+edwards edwin egan egypt egypt's eiffel eileen einstein eisenhower elaine eleanor elena elgin eli elias elijah eliot elisa elisabeth elise eliza elizabeth ella
+elle ellen ellie ellington elliot elliott ellis ellison elmo elsa elsevier elsie elton elvis ely emanuel emerson emi emil emile emilia emilio emily eminem emma
+emmanuel emmett emmy emory enfield engel england england's ennis enoch enrique enzo eos ephraim epsom epstein erasmus erdogan eric erica erich erickson ericsson
+erie erik erika erin eritrea ernesto ernie ernst erwin escobar essendon essex esteban esther estonia ethan ethel ethereum ethiopia etienne eton etsy eu's eugene
+eun eurasia europa europe europe's eurovision evan evans evelyn everett everton ewan exeter exo exxon ezekiel ezra fabian fabio fabregas facebook facebook's
+fairbanks fairfax fairfield fallon fannie farage farah fargo farley farrell faso fatima faulkner faust faye fayetteville fbi's federer federico fedex feldman
+felicia felipe felix fenton fenway ferdinand fergus ferguson fernandez fernando ferrari ferrer fia fidel fifa fiji finland finley fiona firefox fischer fisk
+fitz fitzgerald fitzpatrick flanagan flanders fleetwood flickr flinders florence florida florida's floyd flynn fonda fong fontaine fordham forrester forster
+forsyth fortnite fourier foxx fran france france's francesca francesco francis francisco franco francois franken frankfurt frankie franklin franz françois
+fraser frazier fred freddie freddy frederic frederick fremantle fremont fresno freud frey frick friedman friedrich fritz fuji fukushima fulham fullerton fulton
+fy gabe gabriel gabrielle gaddafi gaia gail gainesville gaius galilee galileo gallagher gallipoli gallo galloway gallup galveston galway gambia gan gandalf
+gandhi garcia garcía gardiner gardner gareth garfield garnett garrett garry garvey gary gaston gatorade gatsby gaulle gavin gayle gaza geelong genevieve geoff
+geoffrey georg george george's georges georgetown georgia georgia's georgie georgina gerald gerard germain germany germany's gerrard gerry gertrude getty
+gettysburg ghana gia gibbs gibraltar gibson gideon gigi gil gilbert giles gillespie gillette gillian gilmore gina gingrich ginny gino giorgio giovanni giroud
+github giuliani giuseppe gladstone glasgow glastonbury glendale glenn glock gloria gloucester gloucestershire gmail goa goddard godfrey godwin godzilla goethe
+gogh goku goldberg goldie goldman goldstein gomez gonzaga gonzales gonzalez gonzalo goodman goodwin goodyear gopro gorbachev gordon gorman gotham gough gould
+gracie grady graeme grafton grammy grammys granada granville grayson greece greenberg greene greenland greensboro greenville greenwich greg gregg gregor gregory
+grenada greta gretchen griffith griffiths grimm groot grossman gtx guam guangdong guangzhou guantanamo guardiola guatemala gucci guerrero guggenheim guido
+guildford guillermo guinness gujarat gump gundam gunn gunnar gunther guo gupta gustav gustavo guthrie gutierrez guyana gwen hackett hadley hagen hague hahn
+hailey haiti haley halifax halle halsey hamas hamid hamilton hamilton's hamish hamlin hammond hampden hampshire hampstead hampton hana hancock hanley hanna
+hannah hannibal hannity hanoi hanover hansen hanson hara harcourt hari harlan harlem harley harlow harman harmon harold harper's harriet harrington harris
+harrisburg harrison hartford hartley hartman harvard harvey haryana hasan haskell hassan hastings hatfield hathaway havana hawaii hawke hawkeye hawkins hawley
+hawthorne hayden hayley haynes hayward healy hearst heathrow hebron heidelberg heidi heineken heinrich heinz heisman helen helena helene helsinki hemingway
+hemsworth henderson hendricks hendrix henley hennessy henri henrietta henrik henson hepburn herbert hercules hereford herman hermann hermione hernandez herrera
+hershey hertfordshire herzegovina hess hewitt hewlett heywood hezbollah hicks higgins higgs hilary hilda hillary hillary's hillsborough hilton himalayas
+hiroshima hirsch hitachi hitchcock hitler hitler's hobart hobbes hobbs hoboken hodge hodges hodgson hoffman hogg hogwarts holland hollis holloway hollywood
+hollywood's homers honda honduras hong honolulu hopkins horace horatio horne horowitz horton houghton houston howard howard's howe howell howie hoyt htc hu hua
+huang huawei hubbard hubble hubert huddersfield hudson huey huffington hugh hughes hugo hulu humboldt hume humphrey hungary huntington huntsville huron hussain
+hussein hutchinson hutton huxley hwang hy hyatt hyde hyderabad hye hyun hyundai iain ian ibiza ibrahim iceland icloud ida idaho idris iggy igor ike ikea
+illinois ima imran ina india india's indiana indianapolis indo indonesia indus ingram ingrid insta instagram interpol inverness ios iowa ipad iphone iphones
+ipswich iqbal iran iran's iraq iraq's ireland ireland's irene irina irma irvine irving irwin isaac isabel isabella isabelle isaiah isla islamabad islington
+ismail israel israel's issa istanbul italia italy italy's ithaca itunes ivan izzy jace jackie jackman jackson jackson's jacksonville jacob jacobs jacobson
+jacqueline jacques jae jai jaime jaipur jakarta jakob jamaica jamal james's jameson jamestown jamie jammu jana jane jane's janet janice janine janis jansen
+janus japan japan's jarrett jarvis jason javascript javier jax jayne jean jeanette jeanne jeb jed jeff jefferson jeffery jeffrey jeffries jehovah jehovah's
+jekyll jen jenkins jenna jenner jennie jennifer jennings jens jensen jeong jeremiah jeremy jericho jerome jerry jerry's jerusalem jesse jessica jessie jesus jia
+jiang jill jillian jim jim's jimi jimmie jl joachim joan joanna joanne joaquin jocelyn jodi jodie jody joe joe's joel joffrey johan johann johanna johannes
+johannesburg johansson john john's johnnie johnny johns johnson johnson's johnston johnstone jojo jolie jon jonah jonas jonathan jones joni jonny joo joon
+jordan jordan's jorge jose josef joseph joseph's josephine joshua josiah josie josé joyce ju juan judah judd jude judith judy julia julian julie julien juliet
+juliette julio julius jung juno justin justine juventus kabir kabul kahn kai kal kalamazoo kamal kane kano kansas kant kanye kaplan kapoor kar karachi karan
+kardashian kareem kari karim karl karnataka kashmir kate katharine katherine kathleen kathmandu kathryn kathy katie kato katrina katy katz kaufman kavanaugh
+kawasaki kawhi kay kaye kayla kazakhstan keane kearney keating keaton kee keegan keenan keith keller kelley kellogg kelsey kemp kendall kendra kendrick kennedy
+kennedy's kenneth kenny kensington kent kentucky kenya kenyon kepler kerala kermit kern kerr kerry kershaw kessler kev kevin keynes khaled khalid khalil
+khartoum khrushchev kia kidd kieran kiev kilda kim kim's kimball kimberley kimberly kimi kimmel kingsley kingston kira kirby kirkland kirsten kirsty kissinger
+klaus klein klopp knicks knowles knox knoxville kobe koch kodak koh kohli kolkata kombat kool korea korea's kors kosovo kramer kris krishna kristen kristin
+kristina kroger kruger kumar kung kurdistan kurt kush kushner kuwait kwon kyiv kyle kylie kyoto kyrgyzstan kyung lacey lafayette lago lagos laguna lahore lai
+lakewood lamar lamborghini lamont lampard lancashire lancaster lancelot landon landry langdon lange langley lanka lannister lansing lara larkin larry lars
+larsen larson larsson latham latvia laude lauderdale lauren laurence laurent laurie lausanne lawrence lawson lawton lazarus leah leanne lear lebanon leblanc
+lebron lehigh lehman lehmann leia leicester leicestershire leigh leighton leila leinster leipzig leith leland len lena lenin leningrad lennon lennox lenny
+lenovo leon leonard leonardo leone leopold leroy lesley leslie leto leung levi levin levine lewis lexi lexington lexus liam libby liberia libya lieberman lila
+lille lillian lilly lim lin lina lincoln lincoln's lincolnshire linda lindsay lindsey linkedin linus linux lionel lisa lisbon lithuania liu liv liverpool
+liverpool's livingston livingstone liz liza lizzie lizzy lloyd locke lockhart lockheed lockwood loeb logan lohan lois lok loki lolita lombardi lon london
+london's londonderry loomis lopez lorde loren lorenzo loretta lori lorna lorraine lothian lou louie louis louisa louise louisiana louisville louvre lowe lowell
+lowry loyola lubbock luc luca lucas lucia lucian lucie lucien lucille lucius lucknow lucy ludlow ludwig lui luigi luis luiz luka lukaku lukas luke luke's lund
+luton luxembourg lydia lyft lyle lyman lyme lyn lyndon lynn lynne lyon lyons mabel macarthur macau macbeth macbook macdonald macedonia mach machado mack mackay
+mackenzie maclean macleod macmillan macon macpherson macquarie macy macy's madagascar maddie maddox madeline madison madrid maggie magnus maguire maharashtra
+maher mahmoud mahoney mai maia maine maison maitland maj mak mal malawi malaya malaysia malcolm maldives malibu malik mallory malone maloney malta manafort
+manchester mandela mandy manhattan mani manitoba mann mansfield manson manuel mao marcel marcelo marcia marco marcos marcus margaret margo margot maria mariah
+marian mariana marianne mariano marie marietta marilyn marin marino mario marion marissa marius marjorie markham markov markus marlboro marlborough marlene
+marley marlon marlowe marquette marquez marr marriott marsden marseille marsha marshall marta martha martha's martina martinez marty martyn marvin marx mary
+mary's maryland maría maserati massachusetts massey mastercard masterchef mateo matheson mathew mathews mathias mathieu matic matilda matt matt's matteo matthew
+matthews matthias matty mau maud maude maui maureen maurice mauritius maury maximus maxine mayfair mayfield maynard mayweather mazda mcallister mcbride mccabe
+mccain mccall mccann mccarthy mccartney mcconnell mccormack mccormick mccoy mcdermott mcdonald mcdonald's mcdonalds mcdonnell mcdowell mcgee mcgill mcgovern
+mcgowan mcgrath mcgraw mcgregor mcguire mcintosh mcintyre mckay mckee mckenna mckenzie mckinley mckinney mckinnon mclaren mclaughlin mclean mcleod mcmahon
+mcmanus mcmaster mcmillan mcnamara mcpherson mcqueen meade medicaid medici megan meghan mein melanie melbourne melinda mellon melo melrose melville melvin
+memphis mena mendoza meng menzies mercedes merck meredith merkel merrick merrill merritt merseyside merton meryl messi metallica mexico mexico's meyer meyers
+mia miami micah michael michael's michaels michel michelangelo michele michelin michelle michigan michigan's mick microsoft microsoft's middlesbrough middlesex
+middleton middletown mifflin miguel mika mikey mikhail mila milan milano mildred miley milford miliband millar millie milly milne milner milton milwaukee mimi
+minaj mindy minerva minh minn minneapolis minnesota minnie minsk mio mira miranda miriam mississippi missouri mitch mitchell mitsubishi mobil moby moe moffat
+mohamed mohammad mohammed moines moira mojave moldova molina molly monaco monet mongolia monica monique monmouth monroe monsanto mont montague montana
+montenegro monterey montgomery montreal montrose monty mooney moore moore's moran moreno mori moriarty morley morris morrison morrissey mortimer morton morty
+mos moscow moses mosley mosul motogp motorola motown mourinho moyes mozambique mozart mozilla mubarak mueller mugabe muhammad muir mulder mullen mullins mumbai
+mumford mundo munich munster murdoch murdock muriel murray musa mussolini mustafa myanmar myers myles myra nadal nadia nadine nafta nagar nagasaki nairobi
+nakamura namibia nancy nanjing naomi napa napier naples napoli narendra naruto nas nasa's nash nashville nassau natalia natalie natasha nate nathan nathaniel
+navarro nawaz nazareth nbc's neal nebraska nehru neil neill nel nell nellie nelly nemo neo nepal nero netanyahu netflix netherlands neumann nevada neville
+newark newbury newcastle newell newfoundland newman newport newsweek newtown neymar nfl's ngos nguyen niagara niall nicaragua nicholas nicholls nichols
+nicholson nickelodeon nicki nicky nico nicola nicolas nicole nielsen nietzsche nigel nigeria nigeria's nik nike niki nikita nikki niko nikolai nikon nile nina
+nino nintendo nissan nixon noah noah's nobel nokia nola nolan noor nora nord nordstrom normandy norris northampton northrop northumberland norton norway norwich
+norwood notre nottingham nottinghamshire novak novo nugent nuremberg nvidia o'brien o'connell o'connor o'donnell o'keefe o'leary o'malley o'neal o'neil o'neill
+o'reilly o'sullivan oahu oakland oakley obama obama's obamacare oceania octavia odessa odin ogden ohio okinawa oklahoma olaf oldham oleg olga olivia olivier
+ollie olsen olson olympia olympus omaha oman omar oneplus ontario oprah optimus ora oregon ori orion orkney orlando orleans orson ortega ortiz orton orwell
+osaka osama osborn osborne osbourne osiris oslo oswald othello otis ottawa owen owens oxfordshire ozil ozzy pablo pac packard paco pacquiao paddington padilla
+paige paine pakistan pakistan's palermo palestine palin palo pamela panasonic paolo papua paraguay parker's parkinson parkinson's parramatta parrish pasadena
+paterson patreon patrice patricia patrick patrick's patterson patti patton paul paul's paula paulie pauline paulo paulson pavel paxton payne paypal payton paz
+peabody pearce pearson pedro peggy pelosi pembroke pendleton penelope peng penn pennsylvania pensacola peoria pepe pepsi percy perez peri perkins persia perth
+peru peshawar pete peter's peterborough peters petersburg petersen peterson petra petri peugeot peyton peña pfizer pharrell phelps phil philadelphia philip
+philippe philips phillies phillip phillips philly phoebe phuket phyllis pic.twitter.com picard picasso piccadilly pico piero pierre pierson pietro pikachu
+pinterest pisa pitt pittsburgh pixar planck plato platt playstation plymouth pogba pokemon pokémon poland polk pompeii pompey pontiac poole porsche porte
+portland portman porto portsmouth portugal poseidon potomac powell prada prague prasad pratt prentice prescott presley preston pretoria princeton priscilla
+pritchard prius prometheus provence prussia pryor puerto puget puig pulitzer pullman pune punjab purcell purdue putin putin's putnam pyongyang qaeda qatar qin
+qing qu qualcomm quebec queensland quentin quincy quinn rachael rachel radcliffe radiohead rae rafa rafael rahman rahul rajasthan raleigh ralph rama raman rambo
+ramirez ramon ramona ramos ramsay ramsey rana randall randolph rankin rao raoul raphael rashid rasmussen raul ravi raymond reagan rebecca rebekah reddy redmond
+reece rees reese regan reggie regina reginald regis rei reid reilly reinhardt rembrandt remington remy renault rene renee reno reuben reuters rey reyes reynolds
+reza rhett rhine rhode rhodes rhodesia rhys ricardo richard richard's richards richardson richie richmond richter ricky rico ridley riga riggs rihanna riley rin
+ringo ripley rita ritchie ritz rivera riyadh rizzo roanoke robb robbie robby robert robert's roberta roberto roberts robertson robinson robson robyn rocco
+rochdale roche rochelle rochester rockefeller rockford rockville rockwell roddy roderick rodgers rodney rodrigo rodriguez rohan rohit roi roland rolex rolf
+rollin rollins romania romano rome romero romney romo ron ronald ronaldo ronan ronnie ronny rooney roosevelt rory ros rosa rosario roscoe rosen rosenberg
+rosenthal rosie ross rossi roswell roth rotherham rothschild rotterdam rousseau routledge rowe rowland rowley roxy roy royce ruben rubin rubio rudolf rudolph
+rudy rufus ruiz rupert russ russel russell russia russia's russo rutgers rutherford rwanda ryan ryan's ryder saab saban sabha sabrina sachs sacramento saddam
+sadie saeed sagan sahara saigon salah salazar saleh salem salford salim salisbury salle salman salvador salvatore salzburg sam sam's samantha samir sammy samoa
+sampson samsung samuel samuels sana sanchez sanderson sandler sandra sanford sanjay santana santander santiago santo santos sara sarah sarah's sarajevo sarasota
+saratoga sasha saskatchewan sato saul saunders scala scandinavia scarborough scarlett schiff schiller schmidt schneider schofield schroeder schultz schulz
+schumacher schumer schuster schwab schwartz schwarzenegger scooby scotland scotland's scott scott's scottsdale scotty scranton scully seahawks seamus sean
+seattle seattle's seaworld sebastian seinfeld selena selma senegal seoul sephora serbia serena sergei sergey sergio seth seung severn sevilla seville seward
+seymour shakespeare shakespeare's shane shankar shannon shapiro shaq sharma sharon sharpe shaun shaw shawn sheehan sheeran sheffield shelby sheldon shelley
+shelton shenzhen shepard sheppard sheridan sherman sherwood sheryl shi shinji shirley shiva sho shrek shrewsbury shri shropshire shu sia siam siberia sichuan
+sicily sidney siegel siegfried silas silva silverman silvio simeon simmons simms simon simon's simone simons simpson simpsons sinai sinatra sinclair sindh
+singapore singapore's singh sinn sion sirius skye skype slade sloan sloane slovakia slovenia smithsonian smyth snapchat snowden snyder sochi socrates sofia soho
+solomon somalia somerset somerville sonia sonoma sony sony's sonya sophia sophie soros soto soundcloud southampton southend southport southwark spacex spain
+spain's sparta spence spencer spiderman spiegel spielberg spock spokane spongebob spotify springfield springsteen sta stacey stacy stafford staffordshire stalin
+stamford stanford stanley stanton starbucks starr staten steele steelers stefan stefano steinberg stella steph stephan stephanie stephen stephens stephenson
+steve steven stevens stevenson stevie stewart stirling stockholm stockton strasbourg stratford stratton strauss streep strickland stu stuart stubbs sturridge
+stuttgart suarez subaru sudan suez suk sullivan sumatra sundance sunderland superbowl susan susanna susie sussex sutherland sutter sutton suzanne suzuki suzy
+suárez sven swann swansea swanson sweden sweden's sweeney swindon switzerland sydney sydney's sylvester sylvia syn syracuse syria syria's t.co tacoma taft
+tahiti tahoe taipei tait taiwan taj tajikistan tal talbot tallahassee tamara tammy tampa tanaka tania tanya tanzania tara tarantino tariq tasmania tata tate
+tatiana tatum taylor taylor's tehran tempe templeton tenn tennant tennessee terence teresa teri terrell terrence terri tesco tess tessa texas thailand thea
+thelma theodore theresa thi thiago thierry thom thomas thompson thomson thorne thornton thorpe thurston tibet tijuana tim timberlake timmy timor tina tito titus
+tobago tobias tobin todd togo tokyo toledo tolkien tolstoy tomlinson tonga toni topeka tor toronto toronto's torrance toshiba tottenham toulon toulouse townsend
+townsville toyota tracey tracy trafalgar trafford travis trent trenton trevor trinidad trish tristan tron trudeau truman tucson tully tulsa tumblr tunis tunisia
+tupac turin turing turnbull tuscany tyne tyrion tyrone tyson uconn uganda uk's ukraine ulrich ultron ulysses umar uno upton urbana uri ursula uruguay utah utica
+utrecht uttar uzbekistan val valencia valentina valentino valerie vance vancouver vanderbilt vanessa vargas vatican vaughan vaughn vauxhall vega vegas venezuela
+venice ventura vera verde verizon vermont vernon verona versace versailles vettel viagra vicente vick vickers vicki vicky vida vidal vienna viet vietnam vijay
+vikram viktor villiers vimeo vince vincent vinci vinny virgil virginia virginia's vito vivian viz vlad vladimir vodafone vogel voldemort volkswagen volta
+voltaire volvo voss vuitton wa waco wagner wakefield walcott walden waldo waldorf walgreens wallace wallis walmart walsh walt walter walters walton wanda wang
+warhol warrington warsaw warwick warwickshire washington washington's waterford watergate waterhouse watford watkins watson wayne wayne's webb webster wei weibo
+weiner weinstein weiss wembley wendell wendy wendy's wentworth wesley wesleyan westbrook westchester westfield westminster weston westwood wharton whatsapp
+wheaton whitaker whitehall whitehouse whitman whitney whittaker whyte wichita wickham wigan wiggins wii wikileaks wikipedia wil wilbur wilcox wilde wiley
+wilfred wilhelm wilkes wilkins wilkinson willard william william's williams williamsburg williamson willie willis willoughby willy wilmington wilson wilson's
+wilton wiltshire wimbledon winfrey winn winnie winnipeg winslow winston winthrop wisconsin wolfe wolff wolfgang wolverhampton wong woodley woodrow woodstock
+woodward woolf worcester worcestershire wordpress worthington wrestlemania wrexham wyatt wynn wynne wyoming xanax xander xavier xbox xiao xiaomi xinjiang xu
+yadav yamaha yangon yao yellowstone yemen yeo yeon yi yoda yoko yokohama yoon york york's yosemite youtube youtuber youtubers yu yugoslavia yuki yukon yun yung
+yusuf yves yvette yvonne zac zach zachary zack zak zambia zane zara zealand zealand's zeke zelda zeus zhang zhao zhou zhu zimbabwe zimmerman zion zoe zoey zu
+zuckerberg zuma zurich
+
+[abbreviations]
+# Letters and short forms that stand for other words: TV shows as television, but USA, DNA and PM have no word to lead to.
+a.c a.d a.j a.k.a a.m aaa aac aap ab abc abd abi abu ac aca acc acl aclu acm acs ada adc adhd adi adm adp adv ae aes afb afc afl afp ag agm ahl aj al alan als
+ama amc amd ame amg anc ang ani ao aoc aol ap apc api apis aps aq ar ard ari ars asa asc asd asean asl ast asu ata atc atf atk atl atm atp att atv aud av avg az
+b b's b.a b.c b.s ba bas bb bbb bbc bbl bbs bbw bc bce bcs bd bds bdsm bf bg bh bhp bj bjp bk bl blm blu bm bmc bmi bmw bmx bn bnp bo bom bon bos bp bpd br brb
+bs bsc bst bt btc bts btw bu bv bw byu c c.j ca calif cao cas cavs cb cba cbc cbd cbi cbn cbs cbt cc cca ccc ccp ccs cctv cdc cdt ce ceo ceos ces cf cfa cfb cfl
+cfo cfr cfs cg cgi ch ci cia cid cio cir cj ck cl cma cmc cn cnbc cnn cns co coe com cont cp cpa cpc cpl cpr cps cpu cr crc crm crt cs csa csgo csi csr css cst
+csu ct ctr ctrl cts cu cw cx cy d d's d.c d.j daca dae daly db dbs dc dd dea det df dg dh dhs di dia dil dio dir dk dl dlc dm dmc dms dmv dna dnc dns doi doj dp
+dps dre ds dslr dsm dt du dui dv dvr dw e e.g ea eb ec ecb econ ect ed eds edt ee eeg ef eg ei ek el emp eng eo ep epa epl eps eq erp es esa esl espn est eta
+etf eu eur ev eva exp ext ez f faq fb fbi fc fca fcc fd fda fdr fe fei fema ff ffa fi fide fil fl fla flo fm fn fo fol fp fps fr fra fs fsa fsu ftc ftp fw fx
+fyi g g's gaap gb gc gcc gcse gd gdp ge gf gg gh gk gl gm gma gmbh gmc gmo gmt gp gpa gps gpu gq gr gs gsm gst gt gta gtfo gui gw h h.r hb hbo hc hd hdd hdmi
+hdr hf hg hiv hk hl hou hp hpv hq hrc hs hsbc ht html http https hvac hw hwy i.e ia iaea ib ibm ic icc ich ico ics ict icu idc idf idk ie ieee ig ign ii iii ik
+il imax imdb imf img imo ind inf int io ioc iot ip ipa ipads ipl ipo ipod ips iq ir ira irc irl irs isa isbn isi isil isp isps ito itt itv iu iv ivf ix j j.c
+j.d j.j j.k j.p j.r ja jb jc jd je jfk jg ji jj jk jm jour jp jpeg jr js jt jv jw k ka kb kc kd ke kew kfc kgb kh kj kk kkk kl kn ko kp kr ks kt ku kv ky l l.a
+lal lan lapd lc lcd ld lds le lf lg lgbt lgbtq lh li liga lis lj ll llc llp lm lmfao ln lng loc lp lps lr ls lsd lsu lte lv lvl ly m m's m.a m.d m.s mb mba mc
+mca mcc mcu md mea mei mep meps mfa mgm mh mich milf mj mk mla mlb mlm mma mn mo mor mott mp mpg mph mps mri mrna msc msg msm msnbc msp msu mtg mtv mv mvp mw mx
+n n.c n.j n.y na naacp nasa nascar nasdaq nb nba nbc nbsp nc ncaa ncis nd nda ndp nea nec neuro nev nf nfc nfl ng ngo nh nhl nhs ni nia nih nj nk nl nm nmr nn
+noaa np npc npr nps nr nra nrc nrl ns nsa nsf nsfw nsw nt nv nw nxt ny nye nypd nyse nyt nyu nz o o.k oa ob oc ocd od odi oecd oem og oj okc ol omg ong ont ooo
+opec org orr os oss ost osu ot otc ou p p.a p.m p.s pak papi pb pbs pc pcb pci pcr pcs pct pd pdf pdp pdt pe pei pes peta pf pga ph ph.d phd php pj pk pkk pl
+pla plc pm pms png po poc poe pol pos potus pp ppc ppg ppm ppp ppv pr prc pri proc ps psa psg psn psp psu pt pta pts ptsd pty pu pv pvc pvp pw q qa qc qld qpr
+qr qt quot r raf rb rbi rbs rc rca rcmp rd re rel res rf rg rgb rh ri ric rican rio rj rl rm rms rn rna rnc ro rp rpg rpm rr rs rsa rss rsvp rt rts ru rus rv rw
+rx s s.a s.c s.h.i.e.l.d sa sae sao sar sars sas sata sb sbs sc sch sci scotus sd sdf sds se sem seo seq ses sf sg sj sk sl sls sm sme smes smh sms sn snl snp
+soc som sox sp spd spp sql sri ss ssc ssd sse ssr ste sti str su suv suvs sv sw sxsw sy syd t t's t.c t.j tae tai tak tb tbh tbs tbsp tc tcp tcu td tds te tec
+tf tfw tg th thc tia tj tl tlc tm tmz tn tna tnt tp tpp tr tru ts tsa tsp tt tw tx ty u u.k u.n u.s u.s.a u.s.c ua uae uc ucl ucla ud ue uefa uf ufc ui uk ukip
+ul un una une unesco unicef unix upi url usa usaf usb usc usd usda usgs usps ussr ust utc utd uv uw ux v va var vb vc vfl vg vhs vi vii viii vin vis vm vo vp
+vpn vr vt vu vw w wal wb wc wcw wd wh wi wk wm wnba wo wp wr ws wsj wt wtf wto wu wv ww wwe wwf wwi wwii www x xd xii xiii xiv xl xm xml xo xp xs xv xvi xx y
+ymca z é ó μm
+
+[parts of phrases and of other languages]
+# Pieces that English prints only inside a name or a phrase: de, von, vitro, facto, mid-sentence scraps of French and Spanish.
+ami anglo arte auf avec bei blanca buenos como covent croix cul da dalai das de dei der des deus deutsche dhabi eau ein et faire forza frau garde goto gras gre
+greco hae het hoc ibn institut janata janeiro jazeera kuala lankan lumpur mae mardi masse mit mortem n't nacional nadu nam pai paso pau phnom pius pont por
+pradesh que qui rica ser shui si sie sino suisse sur são ter terre tre tu tzu und verlag versa von vous zur
+
+[misspellings]
+# Two words run together, or typed forms that no dictionary has as a word.
+ain atleast boi bois didn doesn eachother fer highschool isn ofcourse ofthe tha upto ya'll
+
+[written sounds]
+# Drawn-out cries and laughs of no fixed spelling: ohhh, hahaha.
+ahhh arr awww eff hahah hahahaha mah ohh ohhh oo sh soooo sooooo uhhh ummm wah yoo ze
+
+[abuse]
+# Slurs, vulgar words and the themes that the map leaves out, with words and names that only that sense has an entry for.
+af arse asiatic asshole assholes bitch bitches bitching bitchy blowjob bollocks bullshit clit coon cum cumming cunt cunts dickhead dicks dildo dom dumbass
+eskimo fag faggot fanny ffs fg fk friggin fuck fucked fucker fuckers fuckin fucking fucks hentai homo hottie jap les mf midget mong motherfucker motherfuckers
+motherfucking negro negroes nigga niggas nigger oriental pedophile pedophiles pedophilia piss pissed pisses pissing pom pornhub pussies pussy redskins retard
+retarded scumbag shit shit's shite shits shitting shitty sissy slut sluts slutty titties titty tran tranny turd twat whore whores yt

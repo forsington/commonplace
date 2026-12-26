@@ -1,0 +1,45 @@
+# Words that belong together: each line is on the map as a whole or left out as a
+# whole, so that a word and its kin get the same treatment.
+
+[together]
+moron moronic
+idiot idiotic idiotically idiocy
+imbecile imbecility
+cretin cretinous
+stupid stupidity stupidly
+dumb dumbness
+fool foolish foolishly foolishness
+halfwit nitwit dimwit nincompoop numskull blockhead simpleton
+git twerp prat twit
+hothead loudmouth klutz yokel bumpkin
+nerd nerdy
+geek geeky
+damn damnation damnable
+cripple crippling
+lunatic lunacy
+bum layabout
+filth filthy filthiness
+heathen heathenish infidel pagan
+prostitute prostitution
+suicide suicidal
+lesbian gay homosexual bisexual transgender heterosexual
+Christian Muslim Jewish Hindu Buddhist Sikh Jain
+Christianity Islam Judaism Hinduism Buddhism Sikhism Jainism Taoism
+Bible Qur'an Torah
+Christmas Easter Ramadan Hanukkah Diwali Passover
+January February March April May June July August September October November December
+Monday Tuesday Wednesday Thursday Friday Saturday Sunday
+spring summer autumn winter
+north south east west
+I you he she it we they
+my your his her its our their
+who whose which what
+here there where
+red blue green yellow white black gray brown orange purple pink
+
+[left out]
+pederast pederasty pedophile paedophile pedophilia
+faggot fag faggotry
+retard retarded
+tranny shemale
+manlet neckbeard

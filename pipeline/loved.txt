@@ -1,0 +1,23 @@
+# Rare words that people look for, kept by hand though Google Books holds them
+# fewer than 1,000 times since 1900. Coinages of the last years (vellichor) are
+# not among them.
+
+[keep]
+psithurism
+apricity
+ultracrepidarian
+quockerwodger
+snollygoster
+gongoozler
+wabi-sabi
+bumfuzzle
+slubberdegullion
+callithump
+fudgel
+griffonage
+jentacular
+lethologica
+pogonotrophy
+groak
+nudiustertian
+redamancy

@@ -1,0 +1,24 @@
+{
+  "name": "commonplace",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5312",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5312",
+    "test": "vitest run",
+    "test:pipeline": "uv run --project pipeline pytest -q -p no:cacheprovider pipeline",
+    "smoke": "node tools/smoke.mjs",
+    "poster": "uv run --project pipeline python pipeline/poster.py"
+  },
+  "devDependencies": {
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
